@@ -1,0 +1,11 @@
+/* src/index.css */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #0b1220;     /* nền tối */
+  color: #e5e7eb;          /* chữ sáng */
+  font-family: Inter, system-ui, sans-serif;
+}

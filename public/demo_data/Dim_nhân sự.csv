@@ -1,0 +1,1001 @@
+ID;Ten_nhan_vien;Tuoi;Gioi_tinh;Team;Lô;Khu_vuc;Ngay_vao;Trang_thai;Ngay_ra;Tham_nien_thang;Luong_1_buoi
+NS0001;Hoang Van Thi Vinh;47;Nu;1;A1;A;23/02/2024;Ðã ngh? vi?c;27/12/2025;23;750.000
+NS0002;Dang Van Thi Dung;53;Nam;1;A1;A;08/05/2025;Ðang làm vi?c;;8;750.000
+NS0003;Pham Van Thi Hanh;41;Nu;1;A1;A;15/07/2024;Ðã ngh? vi?c;02/08/2025;14;750.000
+NS0004;Pham Gia Xuan;51;Nam;1;A1;A;19/06/2025;Ðang làm vi?c;;7;750.000
+NS0005;Pham Van Thi Long;47;Nam;1;A1;A;13/07/2024;Ðang làm vi?c;;18;750.000
+NS0006;Huynh Anh Giang;48;Nam;1;A1;A;09/05/2024;Ðang làm vi?c;;20;750.000
+NS0007;Dang Gia Linh;37;Nam;1;A1;A;24/02/2025;Ðang làm vi?c;;11;750.000
+NS0008;Nguyen Minh Xuan;41;Nam;1;A1;A;18/08/2025;Ðang làm vi?c;;5;750.000
+NS0009;Dang Anh Yen;55;Nam;1;A1;A;24/09/2025;Ðã ngh? vi?c;28/10/2025;2;750.000
+NS0010;Bui Thi Mai;42;Nu;2;A2;A;27/07/2025;Ðang làm vi?c;;6;750.000
+NS0011;Dang Thi Kim Cuong;44;Nam;2;A2;A;02/10/2025;Ðang làm vi?c;;3;750.000
+NS0012;Dang Thi Kim Mai;49;Nu;2;A2;A;07/04/2025;Ðang làm vi?c;;9;750.000
+NS0013;Tran Ngoc Yen;54;Nu;2;A2;A;21/03/2024;Ðang làm vi?c;;22;750.000
+NS0014;Nguyen Hong Y;53;Nam;2;A2;A;05/10/2024;Ðang làm vi?c;;15;750.000
+NS0015;Hoang Thi Kiet;51;Nu;2;A2;A;01/07/2024;Ðã ngh? vi?c;06/11/2025;17;750.000
+NS0016;Bui Thanh Linh;50;Nam;2;A2;A;01/12/2024;Ðang làm vi?c;;13;750.000
+NS0017;Huynh Minh Yen;53;Nam;2;A2;A;25/04/2024;Ðã ngh? vi?c;30/04/2025;13;750.000
+NS0018;Do Van Thi Huy;53;Nam;3;A3;A;20/10/2025;Ðang làm vi?c;;3;750.000
+NS0019;Bui Minh Bao;38;Nam;3;A3;A;11/05/2024;Ðang làm vi?c;;20;750.000
+NS0020;Tran Van Linh;39;Nu;3;A3;A;27/07/2025;Ðã ngh? vi?c;21/10/2025;4;750.000
+NS0021;Bui Minh My;51;Nam;3;A3;A;31/03/2025;Ðang làm vi?c;;10;750.000
+NS0022;Huynh Thanh Tam;47;Nam;3;A3;A;26/04/2025;Ðang làm vi?c;;9;750.000
+NS0023;Tran Hong Son;37;Nu;3;A3;A;28/10/2024;Ðã ngh? vi?c;08/06/2025;9;750.000
+NS0024;Hoang Thanh Kiet;44;Nam;3;A3;A;08/06/2024;Ðang làm vi?c;;19;750.000
+NS0025;Vo Thanh Long;47;Nam;3;A3;A;20/06/2024;Ðang làm vi?c;;19;750.000
+NS0026;Le Thi Kim Lam;36;Nam;3;A3;A;20/09/2025;Ðang làm vi?c;;4;750.000
+NS0027;Vo Quoc Cuong;37;Nam;4;A4;A;21/03/2024;Ðang làm vi?c;;22;750.000
+NS0028;Le Thanh Trang;49;Nam;4;A4;A;18/03/2025;Ðang làm vi?c;;10;750.000
+NS0029;Dang Quoc Linh;48;Nu;4;A4;A;02/02/2025;Ðang làm vi?c;;11;750.000
+NS0030;Le Minh Khanh;50;Nam;4;A4;A;19/02/2025;Ðang làm vi?c;;11;750.000
+NS0031;Hoang Thi Nhi;37;Nam;4;A4;A;11/09/2025;Ðang làm vi?c;;4;750.000
+NS0032;Dang Gia Chi;45;Nu;4;A4;A;23/07/2024;Ðang làm vi?c;;18;750.000
+NS0033;Do Thanh Yen;42;Nam;4;A4;A;21/09/2024;Ðang làm vi?c;;16;750.000
+NS0034;Bui Thanh Hoa;55;Nam;4;A4;A;31/07/2025;Ðang làm vi?c;;6;750.000
+NS0035;Pham Van Thi Binh;53;Nu;4;A4;A;10/09/2024;Ðang làm vi?c;;16;750.000
+NS0036;Hoang Ngoc Hanh;52;Nu;5;A5;A;21/09/2025;Ðang làm vi?c;;4;750.000
+NS0037;Hoang Van Son;53;Nu;5;A5;A;15/09/2025;Ðã ngh? vi?c;13/12/2025;4;750.000
+NS0038;Tran Quoc Phat;36;Nu;5;A5;A;11/04/2025;Ðã ngh? vi?c;16/08/2025;5;750.000
+NS0039;Pham Thi Kim Xuan;48;Nam;5;A5;A;02/05/2025;Ðã ngh? vi?c;13/06/2025;2;750.000
+NS0040;Vo Hong Thien;48;Nam;5;A5;A;15/09/2025;Ðang làm vi?c;;4;750.000
+NS0041;Nguyen Duc Dung;51;Nam;5;A5;A;18/05/2024;Ðang làm vi?c;;20;750.000
+NS0042;Bui Van Thi Y;36;Nam;5;A5;A;26/08/2025;Ðang làm vi?c;;5;750.000
+NS0043;Le Van Thi Cuong;45;Nam;5;A5;A;07/02/2025;Ðang làm vi?c;;11;750.000
+NS0044;Do Duc Ngan;53;Nam;6;A6;A;23/08/2025;Ðã ngh? vi?c;17/12/2025;5;750.000
+NS0045;Pham Thanh Long;50;Nam;6;A6;A;09/11/2024;Ðã ngh? vi?c;15/11/2025;13;750.000
+NS0046;Nguyen Ngoc Phat;48;Nam;6;A6;A;19/02/2024;Ðang làm vi?c;;23;750.000
+NS0047;Do Ngoc Chi;52;Nam;6;A6;A;02/04/2025;Ðang làm vi?c;;9;750.000
+NS0048;Huynh Duc Huy;45;Nam;6;A6;A;26/02/2025;Ðang làm vi?c;;11;750.000
+NS0049;Nguyen Duc Ngan;42;Nam;6;A6;A;01/04/2025;Ðã ngh? vi?c;14/06/2025;3;750.000
+NS0050;Tran Thanh Hanh;48;Nu;6;A6;A;07/02/2024;Ðang làm vi?c;;23;750.000
+NS0051;Do Quoc Trang;44;Nam;6;A6;A;18/12/2024;Ðang làm vi?c;;13;750.000
+NS0052;Dang Thi Hanh;40;Nam;7;A7;A;09/09/2024;Ðang làm vi?c;;16;750.000
+NS0053;Dang Thi Kim Khanh;43;Nam;7;A7;A;31/07/2025;Ðang làm vi?c;;6;750.000
+NS0054;Hoang Quoc Tam;52;Nu;7;A7;A;25/12/2024;Ðang làm vi?c;;13;750.000
+NS0055;Bui Ngoc Y;42;Nam;7;A7;A;24/08/2025;Ðang làm vi?c;;5;750.000
+NS0056;Dang Thi Kim Son;43;Nu;7;A7;A;08/05/2024;Ðang làm vi?c;;20;750.000
+NS0057;Le Duc Chi;46;Nu;7;A7;A;29/08/2025;Ðang làm vi?c;;5;750.000
+NS0058;Bui Gia Vinh;40;Nu;7;A7;A;30/06/2025;Ðang làm vi?c;;7;750.000
+NS0059;Le Quoc Mai;43;Nam;7;A7;A;05/07/2025;Ðang làm vi?c;;6;750.000
+NS0060;Le Van Phat;52;Nam;7;A7;A;08/11/2024;Ðang làm vi?c;;14;750.000
+NS0061;Tran Gia Xuan;35;Nu;8;A8;A;02/07/2025;Ðang làm vi?c;;6;750.000
+NS0062;Huynh Van Thi Kiet;37;Nam;8;A8;A;31/07/2025;Ðã ngh? vi?c;04/12/2025;6;750.000
+NS0063;Hoang Duc Manh;46;Nam;8;A8;A;07/07/2025;Ðang làm vi?c;;6;750.000
+NS0064;Le Quoc Vy;44;Nu;8;A8;A;23/09/2024;Ðang làm vi?c;;16;750.000
+NS0065;Pham Thanh Ngan;44;Nam;8;A8;A;20/10/2025;Ðang làm vi?c;;3;750.000
+NS0066;Pham Van Thi Linh;39;Nu;8;A8;A;30/07/2024;Ðang làm vi?c;;18;750.000
+NS0067;Le Quoc Quang;43;Nam;8;A8;A;10/02/2024;Ðã ngh? vi?c;18/06/2025;17;750.000
+NS0068;Le Quoc Chi;40;Nam;8;A8;A;07/07/2025;Ðã ngh? vi?c;07/11/2025;5;750.000
+NS0069;Vo Hong Thao;52;Nam;9;A9;A;31/01/2024;Ðang làm vi?c;;24;750.000
+NS0070;Do Ngoc Kiet;45;Nam;9;A9;A;16/09/2025;Ðã ngh? vi?c;23/11/2025;3;750.000
+NS0071;Tran Anh Thien;36;Nam;9;A9;A;15/09/2025;Ðã ngh? vi?c;31/10/2025;2;750.000
+NS0072;Le Gia Dat;51;Nu;9;A9;A;07/02/2024;Ðang làm vi?c;;23;750.000
+NS0073;Vo Quoc Trang;36;Nam;9;A9;A;09/10/2025;Ðang làm vi?c;;3;750.000
+NS0074;Bui Thanh Long;46;Nu;9;A9;A;16/06/2024;Ðang làm vi?c;;19;750.000
+NS0075;Le Hong Phat;48;Nam;9;A9;A;13/03/2024;Ðang làm vi?c;;22;750.000
+NS0076;Nguyen Van Thi Nhi;49;Nam;9;A9;A;13/12/2024;Ðang làm vi?c;;13;750.000
+NS0077;Bui Van Thi Dung;49;Nu;9;A9;A;03/10/2024;Ðã ngh? vi?c;29/08/2025;11;750.000
+NS0078;Le Gia Chi;39;Nam;10;A10;A;26/01/2024;Ðang làm vi?c;;24;750.000
+NS0079;Vo Van Thi Binh;37;Nam;10;A10;A;12/10/2024;Ðã ngh? vi?c;01/08/2025;11;750.000
+NS0080;Dang Thanh Thao;42;Nam;10;A10;A;05/10/2025;Ðang làm vi?c;;3;750.000
+NS0081;Pham Van Thi Vy;53;Nam;10;A10;A;18/09/2025;Ðang làm vi?c;;4;750.000
+NS0082;Huynh Van Yen;43;Nam;10;A10;A;24/08/2025;Ðang làm vi?c;;5;750.000
+NS0083;Huynh Van Lam;49;Nam;10;A10;A;01/02/2024;Ðang làm vi?c;;23;750.000
+NS0084;Dang Thanh Tuan;46;Nu;10;A10;A;21/01/2024;Ðã ngh? vi?c;27/11/2025;23;750.000
+NS0085;Do Gia My;54;Nam;10;A10;A;16/07/2025;Ðang làm vi?c;;6;750.000
+NS0086;Le Hong Tuan;46;Nam;10;A10;A;08/06/2024;Ðang làm vi?c;;19;750.000
+NS0087;Pham Thi Kim Nhi;50;Nam;11;A11;A;02/01/2024;Ðang làm vi?c;;24;750.000
+NS0088;Le Gia Nam;44;Nam;11;A11;A;27/01/2024;Ðang làm vi?c;;24;750.000
+NS0089;Le Van Thi Y;38;Nam;11;A11;A;08/06/2024;Ðã ngh? vi?c;02/08/2025;15;750.000
+NS0090;Vo Duc Ngan;46;Nam;11;A11;A;15/05/2025;Ðang làm vi?c;;8;750.000
+NS0091;Pham Anh Phat;49;Nam;11;A11;A;23/06/2025;Ðang làm vi?c;;7;750.000
+NS0092;Huynh Gia Tuan;36;Nam;11;A11;A;09/09/2024;Ðã ngh? vi?c;02/08/2025;12;750.000
+NS0093;Bui Hong Yen;39;Nam;11;A11;A;09/04/2025;Ðang làm vi?c;;9;750.000
+NS0094;Vo Hong Hoa;52;Nam;11;A11;A;04/10/2025;Ðang làm vi?c;;3;750.000
+NS0095;Dang Thanh Nhi;44;Nam;11;A11;A;23/01/2024;Ðang làm vi?c;;24;750.000
+NS0096;Dang Duc Linh;36;Nam;12;A12;A;10/10/2025;Ðã ngh? vi?c;01/12/2025;3;750.000
+NS0097;Bui Quoc Chi;55;Nam;12;A12;A;22/05/2025;Ðang làm vi?c;;8;750.000
+NS0098;Dang Thi Yen;51;Nu;12;A12;A;12/12/2024;Ðã ngh? vi?c;14/07/2025;8;750.000
+NS0099;Bui Thi Kim Linh;46;Nam;12;A12;A;16/09/2025;Ðang làm vi?c;;4;750.000
+NS0100;Do Duc Hieu;46;Nu;12;A12;A;25/03/2024;Ðang làm vi?c;;22;750.000
+NS0101;Pham Thi Vinh;49;Nam;12;A12;A;05/01/2024;Ðang làm vi?c;;24;750.000
+NS0102;Hoang Van Khanh;42;Nam;12;A12;A;26/01/2024;Ðang làm vi?c;;24;750.000
+NS0103;Huynh Minh Bao;47;Nu;12;A12;A;20/02/2025;Ðang làm vi?c;;11;750.000
+NS0104;Hoang Minh An;49;Nu;12;A12;A;14/04/2025;Ðang làm vi?c;;9;750.000
+NS0105;Pham Duc Mai;53;Nam;13;A13;A;27/11/2024;Ðang làm vi?c;;14;750.000
+NS0106;Bui Gia Yen;47;Nu;13;A13;A;14/06/2024;Ðang làm vi?c;;19;750.000
+NS0107;Do Thi Kim Manh;45;Nu;13;A13;A;21/08/2025;Ðã ngh? vi?c;04/11/2025;4;750.000
+NS0108;Pham Quoc Dat;51;Nam;13;A13;A;10/07/2025;Ðang làm vi?c;;6;750.000
+NS0109;Pham Van Thi Son;36;Nu;13;A13;A;25/09/2024;Ðang làm vi?c;;16;750.000
+NS0110;Tran Duc Thao;42;Nam;13;A13;A;06/03/2024;Ðã ngh? vi?c;12/09/2025;19;750.000
+NS0111;Huynh Minh Khanh;39;Nam;13;A13;A;04/02/2025;Ðang làm vi?c;;11;750.000
+NS0112;Pham Thi Kim Trang;46;Nam;13;A13;A;08/03/2025;Ðang làm vi?c;;10;750.000
+NS0113;Le Thi Quang;42;Nam;14;A14;A;03/05/2024;Ðang làm vi?c;;20;750.000
+NS0114;Pham Minh Thao;46;Nu;14;A14;A;20/02/2025;Ðang làm vi?c;;11;750.000
+NS0115;Dang Duc Bao;45;Nam;14;A14;A;16/10/2025;Ðang làm vi?c;;3;750.000
+NS0116;Bui Quoc Long;44;Nam;14;A14;A;18/07/2024;Ðang làm vi?c;;18;750.000
+NS0117;Tran Thi Kim My;36;Nam;14;A14;A;30/10/2025;Ðang làm vi?c;;3;750.000
+NS0118;Nguyen Thanh Oanh;48;Nam;14;A14;A;02/10/2024;Ðang làm vi?c;;15;750.000
+NS0119;Vo Thanh Kiet;39;Nu;14;A14;A;10/10/2024;Ðang làm vi?c;;15;750.000
+NS0120;Le Ngoc Dat;52;Nu;14;A14;A;26/03/2024;Ðang làm vi?c;;22;750.000
+NS0121;Le Quoc Lam;45;Nam;14;A14;A;20/04/2024;Ðã ngh? vi?c;25/09/2025;18;750.000
+NS0122;Le Thanh Huy;54;Nam;15;A15;A;04/07/2025;Ðã ngh? vi?c;29/10/2025;4;750.000
+NS0123;Bui Hong Lam;54;Nam;15;A15;A;30/09/2024;Ðang làm vi?c;;16;750.000
+NS0124;Nguyen Hong Phuong;38;Nam;15;A15;A;18/01/2024;Ðã ngh? vi?c;17/12/2025;24;750.000
+NS0125;Bui Gia Phat;47;Nam;15;A15;A;16/07/2024;Ðã ngh? vi?c;25/06/2025;12;750.000
+NS0126;Bui Minh Kiet;46;Nu;15;A15;A;06/03/2025;Ðã ngh? vi?c;21/11/2025;9;750.000
+NS0127;Hoang Gia Xuan;38;Nam;15;A15;A;14/10/2024;Ðang làm vi?c;;15;750.000
+NS0128;Do Thi Tam;36;Nam;15;A15;A;10/10/2025;Ðã ngh? vi?c;20/10/2025;1;750.000
+NS0129;Bui Quoc Vy;49;Nam;15;A15;A;14/09/2024;Ðang làm vi?c;;16;750.000
+NS0130;Le Gia Hanh;46;Nam;16;A16;A;26/02/2025;Ðang làm vi?c;;11;750.000
+NS0131;Huynh Duc Son;42;Nu;16;A16;A;27/09/2025;Ðã ngh? vi?c;11/11/2025;3;750.000
+NS0132;Le Thanh Ngan;50;Nam;16;A16;A;10/05/2024;Ðang làm vi?c;;20;750.000
+NS0133;Nguyen Thanh Long;35;Nam;16;A16;A;28/10/2025;Ðang làm vi?c;;3;750.000
+NS0134;Pham Ngoc Dat;46;Nu;16;A16;A;23/01/2025;Ðang làm vi?c;;12;750.000
+NS0135;Le Quoc An;42;Nu;16;A16;A;13/08/2024;Ðang làm vi?c;;17;750.000
+NS0136;Le Van Thi Nhi;36;Nu;16;A16;A;18/07/2025;Ðang làm vi?c;;6;750.000
+NS0137;Bui Quoc Phat;49;Nam;16;A16;A;14/08/2024;Ðã ngh? vi?c;31/07/2025;12;750.000
+NS0138;Dang Thi Kim Hoa;45;Nam;17;A17;A;28/07/2024;Ðã ngh? vi?c;29/12/2025;18;750.000
+NS0139;Vo Duc My;48;Nu;17;A17;A;16/01/2024;Ðã ngh? vi?c;21/07/2025;19;750.000
+NS0140;Vo Ngoc Tuan;49;Nu;17;A17;A;26/11/2024;Ðang làm vi?c;;14;750.000
+NS0141;Dang Ngoc Thuy;37;Nam;17;A17;A;10/07/2025;Ðang làm vi?c;;6;750.000
+NS0142;Pham Van Nam;41;Nam;17;A17;A;14/10/2024;Ðang làm vi?c;;15;750.000
+NS0143;Nguyen Anh An;51;Nu;17;A17;A;05/03/2025;Ðang làm vi?c;;10;750.000
+NS0144;Nguyen Thi Kim Tam;41;Nam;17;A17;A;19/09/2025;Ðã ngh? vi?c;18/11/2025;3;750.000
+NS0145;Bui Thi Kim Hoa;47;Nam;17;A17;A;02/04/2025;Ðang làm vi?c;;9;750.000
+NS0146;Bui Ngoc Ngan;49;Nu;18;A18;A;14/08/2024;Ðang làm vi?c;;17;750.000
+NS0147;Vo Duc Quang;37;Nu;18;A18;A;11/03/2024;Ðang làm vi?c;;22;750.000
+NS0148;Nguyen Thi Oanh;44;Nu;18;A18;A;06/11/2024;Ðã ngh? vi?c;03/06/2025;8;750.000
+NS0149;Hoang Thi Manh;42;Nu;18;A18;A;18/05/2025;Ðang làm vi?c;;8;750.000
+NS0150;Do Ngoc Manh;43;Nam;18;A18;A;15/10/2025;Ðang làm vi?c;;3;750.000
+NS0151;Le Thanh Nga;50;Nu;18;A18;A;18/01/2025;Ðang làm vi?c;;12;750.000
+NS0152;Do Thanh Hanh;44;Nu;18;A18;A;21/10/2024;Ðang làm vi?c;;15;750.000
+NS0153;Nguyen Thi Kim Thao;50;Nam;18;A18;A;07/04/2024;Ðang làm vi?c;;21;750.000
+NS0154;Do Ngoc Vy;50;Nu;19;A19;A;03/02/2025;Ðã ngh? vi?c;28/04/2025;3;750.000
+NS0155;Do Gia Hanh;45;Nam;19;A19;A;05/02/2025;Ðang làm vi?c;;11;750.000
+NS0156;Do Thanh My;35;Nam;19;A19;A;14/01/2024;Ðang làm vi?c;;24;750.000
+NS0157;Hoang Gia Quang;49;Nu;19;A19;A;19/10/2025;Ðang làm vi?c;;3;750.000
+NS0158;Dang Duc Long;46;Nam;19;A19;A;14/10/2025;Ðang làm vi?c;;3;750.000
+NS0159;Dang Thi Mai;53;Nam;19;A19;A;11/07/2024;Ðang làm vi?c;;18;750.000
+NS0160;Hoang Gia My;48;Nu;19;A19;A;26/12/2024;Ðang làm vi?c;;13;750.000
+NS0161;Do Thi Linh;45;Nam;19;A19;A;07/06/2024;Ðang làm vi?c;;19;750.000
+NS0162;Dang Hong Long;48;Nam;20;A20;A;18/10/2025;Ðã ngh? vi?c;03/12/2025;3;750.000
+NS0163;Dang Van Thi Ngan;47;Nu;20;A20;A;17/10/2025;Ðã ngh? vi?c;04/12/2025;3;750.000
+NS0164;Le Gia Tuan;36;Nu;20;A20;A;30/08/2025;Ðang làm vi?c;;5;750.000
+NS0165;Tran Van Thi Cuong;47;Nam;20;A20;A;13/01/2025;Ðang làm vi?c;;12;750.000
+NS0166;Hoang Thi Dung;46;Nu;20;A20;A;08/06/2025;Ðã ngh? vi?c;26/08/2025;3;750.000
+NS0167;Le Thi Long;43;Nam;20;A20;A;08/01/2024;Ðã ngh? vi?c;27/05/2025;17;750.000
+NS0168;Do Van Thao;49;Nam;20;A20;A;05/09/2024;Ðang làm vi?c;;16;750.000
+NS0169;Le Thi Vy;51;Nam;20;A20;A;27/10/2024;Ðang làm vi?c;;15;750.000
+NS0170;Dang Thi Thuy;43;Nu;21;A21;A;30/07/2024;Ðang làm vi?c;;18;750.000
+NS0171;Bui Quoc Nam;41;Nam;21;A21;A;30/12/2024;Ðã ngh? vi?c;07/11/2025;12;750.000
+NS0172;Nguyen Thi Kim Nhi;35;Nam;21;A21;A;27/07/2025;Ðang làm vi?c;;6;750.000
+NS0173;Nguyen Thanh Nam;44;Nu;21;A21;A;18/03/2025;Ðang làm vi?c;;10;750.000
+NS0174;Vo Gia Mai;46;Nu;21;A21;A;11/08/2024;Ðang làm vi?c;;17;750.000
+NS0175;Hoang Duc Ngan;50;Nam;21;A21;A;21/03/2024;Ðang làm vi?c;;22;750.000
+NS0176;Hoang Thi Dat;41;Nam;21;A21;A;20/02/2024;Ðã ngh? vi?c;26/12/2025;23;750.000
+NS0177;Vo Thi Kiet;48;Nu;21;A21;A;17/11/2024;Ðang làm vi?c;;14;750.000
+NS0178;Hoang Anh Nam;53;Nu;22;A22;A;08/05/2025;Ðang làm vi?c;;8;750.000
+NS0179;Bui Van Thi Xuan;53;Nu;22;A22;A;17/10/2024;Ðang làm vi?c;;15;750.000
+NS0180;Tran Duc Binh;46;Nu;22;A22;A;28/09/2024;Ðã ngh? vi?c;05/07/2025;11;750.000
+NS0181;Huynh Ngoc Trang;36;Nam;22;A22;A;03/12/2024;Ðang làm vi?c;;13;750.000
+NS0182;Huynh Duc Binh;55;Nu;22;A22;A;28/09/2025;Ðang làm vi?c;;4;750.000
+NS0183;Bui Quoc Huy;44;Nam;22;A22;A;25/01/2025;Ðang làm vi?c;;12;750.000
+NS0184;Do Anh Phat;53;Nam;22;A22;A;09/07/2024;Ðã ngh? vi?c;12/10/2025;16;750.000
+NS0185;Pham Duc Quang;38;Nam;22;A22;A;13/01/2024;Ðang làm vi?c;;24;750.000
+NS0186;Tran Thi Kim Y;48;Nu;23;A23;A;30/01/2024;Ðang làm vi?c;;24;750.000
+NS0187;Huynh Van Nhi;41;Nam;23;A23;A;24/03/2025;Ðang làm vi?c;;10;750.000
+NS0188;Huynh Hong Tuan;46;Nu;23;A23;A;09/05/2025;Ðã ngh? vi?c;17/09/2025;5;750.000
+NS0189;Le Anh Y;51;Nam;23;A23;A;24/11/2024;Ðang làm vi?c;;14;750.000
+NS0190;Pham Thanh Khanh;40;Nam;23;A23;A;01/02/2025;Ðang làm vi?c;;11;750.000
+NS0191;Le Duc Trang;47;Nam;23;A23;A;29/06/2024;Ðã ngh? vi?c;23/05/2025;12;750.000
+NS0192;Dang Minh Dat;45;Nam;23;A23;A;08/12/2024;Ðang làm vi?c;;13;750.000
+NS0193;Vo Thi Dung;50;Nam;23;A23;A;04/12/2024;Ðang làm vi?c;;13;750.000
+NS0194;Pham Thi Kim Chi;37;Nu;24;A24;A;09/10/2025;Ðã ngh? vi?c;14/12/2025;3;750.000
+NS0195;Tran Thi Vy;48;Nu;24;A24;A;24/03/2024;Ðã ngh? vi?c;05/05/2025;15;750.000
+NS0196;Le Thanh Kiet;46;Nam;24;A24;A;22/10/2024;Ðang làm vi?c;;15;750.000
+NS0197;Le Anh Tuan;40;Nam;24;A24;A;16/10/2025;Ðã ngh? vi?c;07/12/2025;3;750.000
+NS0198;Dang Hong Huy;43;Nam;24;A24;A;04/09/2024;Ðã ngh? vi?c;17/05/2025;9;750.000
+NS0199;Le Thanh Nam;36;Nam;24;A24;A;17/09/2025;Ðang làm vi?c;;4;750.000
+NS0200;Tran Minh Tuan;50;Nam;24;A24;A;02/02/2025;Ðang làm vi?c;;11;750.000
+NS0201;Vo Quoc Nga;39;Nam;24;A24;A;29/12/2024;Ðang làm vi?c;;13;750.000
+NS0202;Le Anh Cuong;54;Nu;25;A25;A;14/08/2025;Ðang làm vi?c;;5;750.000
+NS0203;Dang Thanh Giang;54;Nam;25;A25;A;24/05/2025;Ðang làm vi?c;;8;750.000
+NS0204;Huynh Duc Trang;52;Nam;25;A25;A;22/02/2024;Ðang làm vi?c;;23;750.000
+NS0205;Hoang Thanh An;55;Nu;25;A25;A;08/05/2024;Ðang làm vi?c;;20;750.000
+NS0206;Vo Hong Ngan;44;Nu;25;A25;A;25/10/2025;Ðang làm vi?c;;3;750.000
+NS0207;Tran Ngoc Xuan;51;Nam;25;A25;A;25/07/2024;Ðang làm vi?c;;18;750.000
+NS0208;Huynh Thi Oanh;42;Nam;25;A25;A;04/09/2024;Ðang làm vi?c;;16;750.000
+NS0209;Bui Duc Bao;35;Nam;25;A25;A;13/04/2025;Ðang làm vi?c;;9;750.000
+NS0210;Tran Van Thi Trang;38;Nam;26;A26;A;12/09/2025;Ðang làm vi?c;;4;750.000
+NS0211;Hoang Thanh Y;35;Nu;26;A26;A;11/10/2025;Ðã ngh? vi?c;03/12/2025;3;750.000
+NS0212;Dang Hong Hieu;43;Nam;26;A26;A;25/02/2024;Ðang làm vi?c;;23;750.000
+NS0213;Le Thanh Tam;39;Nam;26;A26;A;07/04/2024;Ðang làm vi?c;;21;750.000
+NS0214;Bui Gia Hoa;46;Nam;26;A26;A;29/06/2024;Ðang làm vi?c;;19;750.000
+NS0215;Pham Ngoc Hoa;42;Nam;26;A26;A;23/04/2025;Ðang làm vi?c;;9;750.000
+NS0216;Le Duc Kiet;41;Nam;26;A26;A;14/06/2025;Ðang làm vi?c;;7;750.000
+NS0217;Dang Thanh Hoa;36;Nu;26;A26;A;16/05/2025;Ðã ngh? vi?c;22/12/2025;8;750.000
+NS0218;Hoang Thi Vy;41;Nu;27;B1;B;24/07/2024;Ðang làm vi?c;;18;750.000
+NS0219;Le Anh Tam;54;Nam;27;B1;B;25/09/2024;Ðã ngh? vi?c;24/04/2025;8;750.000
+NS0220;Vo Quoc Phat;54;Nam;27;B1;B;31/05/2024;Ðang làm vi?c;;20;750.000
+NS0221;Hoang Quoc Vy;48;Nam;27;B1;B;03/09/2024;Ðang làm vi?c;;16;750.000
+NS0222;Pham Gia Dat;40;Nam;27;B1;B;25/03/2024;Ðang làm vi?c;;22;750.000
+NS0223;Tran Ngoc Vinh;48;Nam;27;B1;B;18/03/2024;Ðang làm vi?c;;22;750.000
+NS0224;Do Minh Hanh;46;Nam;27;B1;B;15/10/2024;Ðang làm vi?c;;15;750.000
+NS0225;Tran Thanh Nhi;40;Nam;27;B1;B;02/08/2025;Ðang làm vi?c;;5;750.000
+NS0226;Huynh Van Xuan;47;Nu;28;B2;B;02/04/2024;Ðang làm vi?c;;21;750.000
+NS0227;Vo Anh Khanh;35;Nam;28;B2;B;25/09/2025;Ðang làm vi?c;;4;750.000
+NS0228;Huynh Thi Phuong;52;Nam;28;B2;B;09/01/2024;Ðang làm vi?c;;24;750.000
+NS0229;Vo Quoc My;36;Nu;28;B2;B;04/09/2025;Ðang làm vi?c;;4;750.000
+NS0230;Dang Gia Dat;54;Nam;28;B2;B;16/02/2024;Ðang làm vi?c;;23;750.000
+NS0231;Do Van Thi Linh;44;Nu;28;B2;B;17/04/2024;Ðã ngh? vi?c;18/10/2025;19;750.000
+NS0232;Hoang Gia Manh;48;Nu;28;B2;B;04/01/2025;Ðang làm vi?c;;12;750.000
+NS0233;Huynh Thi Tuan;38;Nam;28;B2;B;22/08/2025;Ðang làm vi?c;;5;750.000
+NS0234;Tran Minh Tam;43;Nam;28;B2;B;03/09/2024;Ðang làm vi?c;;16;750.000
+NS0235;Do Quoc Khanh;44;Nu;29;B3;B;25/02/2024;Ðang làm vi?c;;23;750.000
+NS0236;Dang Van Manh;44;Nu;29;B3;B;05/04/2025;Ðang làm vi?c;;9;750.000
+NS0237;Vo Van Thi Yen;45;Nam;29;B3;B;18/09/2024;Ðang làm vi?c;;16;750.000
+NS0238;Nguyen Quoc Manh;45;Nam;29;B3;B;11/05/2024;Ðang làm vi?c;;20;750.000
+NS0239;Bui Thanh Binh;45;Nam;29;B3;B;25/07/2024;Ðang làm vi?c;;18;750.000
+NS0240;Do Ngoc Dat;37;Nam;29;B3;B;25/04/2024;Ðang làm vi?c;;21;750.000
+NS0241;Dang Anh Huy;46;Nu;29;B3;B;14/03/2025;Ðang làm vi?c;;10;750.000
+NS0242;Bui Gia Khanh;47;Nu;29;B3;B;25/05/2025;Ðang làm vi?c;;8;750.000
+NS0243;Nguyen Anh Dung;41;Nam;29;B3;B;19/02/2024;Ðang làm vi?c;;23;750.000
+NS0244;Do Thi Kim Dat;40;Nam;30;B4;B;11/04/2025;Ðang làm vi?c;;9;750.000
+NS0245;Bui Van Yen;39;Nam;30;B4;B;07/03/2025;Ðã ngh? vi?c;14/08/2025;6;750.000
+NS0246;Bui Gia Lam;40;Nam;30;B4;B;18/09/2024;Ðang làm vi?c;;16;750.000
+NS0247;Le Duc Mai;53;Nu;30;B4;B;02/10/2025;Ðang làm vi?c;;3;750.000
+NS0248;Huynh Ngoc Nam;54;Nu;30;B4;B;03/09/2024;Ðang làm vi?c;;16;750.000
+NS0249;Vo Thi Kim Nam;48;Nam;30;B4;B;15/04/2024;Ðã ngh? vi?c;05/03/2025;12;750.000
+NS0250;Do Gia Long;50;Nam;30;B4;B;26/07/2024;Ðang làm vi?c;;18;750.000
+NS0251;Pham Van Thi Thao;39;Nam;30;B4;B;07/01/2025;Ðang làm vi?c;;12;750.000
+NS0252;Do Duc Manh;37;Nam;30;B4;B;28/08/2024;Ðang làm vi?c;;17;750.000
+NS0253;Tran Van Y;41;Nu;31;B5;B;05/09/2025;Ðang làm vi?c;;4;750.000
+NS0254;Le Van Thi Khanh;38;Nam;31;B5;B;03/11/2024;Ðang làm vi?c;;14;750.000
+NS0255;Dang Gia Mai;37;Nu;31;B5;B;27/12/2024;Ðã ngh? vi?c;22/11/2025;12;750.000
+NS0256;Hoang Duc Xuan;54;Nam;31;B5;B;18/08/2025;Ðã ngh? vi?c;06/12/2025;5;750.000
+NS0257;Hoang Thi Kim Hanh;42;Nu;31;B5;B;30/12/2024;Ðang làm vi?c;;13;750.000
+NS0258;Hoang Van Thi Hanh;45;Nu;31;B5;B;23/12/2024;Ðang làm vi?c;;13;750.000
+NS0259;Tran Quoc Thien;36;Nam;31;B5;B;21/08/2025;Ðang làm vi?c;;5;750.000
+NS0260;Tran Anh Hieu;36;Nam;31;B5;B;18/12/2024;Ðã ngh? vi?c;27/08/2025;9;750.000
+NS0261;Bui Van Tam;41;Nam;32;B6;B;05/04/2024;Ðang làm vi?c;;21;750.000
+NS0262;Bui Hong Quang;50;Nam;32;B6;B;04/06/2025;Ðang làm vi?c;;7;750.000
+NS0263;Vo Quoc Nam;40;Nam;32;B6;B;22/02/2024;Ðang làm vi?c;;23;750.000
+NS0264;Le Duc Huy;49;Nam;32;B6;B;13/08/2024;Ðang làm vi?c;;17;750.000
+NS0265;Tran Thanh Chi;53;Nam;32;B6;B;10/10/2024;Ðã ngh? vi?c;22/09/2025;12;750.000
+NS0266;Tran Hong Dat;52;Nu;32;B6;B;15/02/2024;Ðang làm vi?c;;23;750.000
+NS0267;Pham Gia Bao;51;Nam;32;B6;B;15/05/2025;Ðang làm vi?c;;8;750.000
+NS0268;Do Minh Thien;41;Nu;32;B6;B;09/09/2024;Ðang làm vi?c;;16;750.000
+NS0269;Do Hong Tuan;48;Nu;32;B6;B;23/10/2024;Ðang làm vi?c;;15;750.000
+NS0270;Hoang Van Hanh;39;Nu;33;B7;B;04/08/2024;Ðã ngh? vi?c;14/10/2025;15;750.000
+NS0271;Huynh Van Thi Hanh;54;Nu;33;B7;B;08/09/2025;Ðang làm vi?c;;4;750.000
+NS0272;Nguyen Quoc Thien;52;Nam;33;B7;B;10/04/2024;Ðang làm vi?c;;21;750.000
+NS0273;Nguyen Hong Nam;43;Nu;33;B7;B;31/01/2025;Ðang làm vi?c;;12;750.000
+NS0274;Do Thi Kim Cuong;50;Nam;33;B7;B;16/10/2024;Ðang làm vi?c;;15;750.000
+NS0275;Tran Thi Mai;36;Nam;33;B7;B;10/04/2024;Ðang làm vi?c;;21;750.000
+NS0276;Hoang Thi Kim Cuong;46;Nu;33;B7;B;19/03/2024;Ðã ngh? vi?c;12/04/2025;14;750.000
+NS0277;Tran Minh Thien;40;Nam;33;B7;B;01/12/2024;Ðang làm vi?c;;13;750.000
+NS0278;Le Van Thi Manh;54;Nam;34;B8;B;09/04/2024;Ðang làm vi?c;;21;750.000
+NS0279;Tran Van Thi Lam;50;Nam;34;B8;B;20/11/2024;Ðang làm vi?c;;14;750.000
+NS0280;Huynh Duc Thao;55;Nam;34;B8;B;09/10/2025;Ðang làm vi?c;;3;750.000
+NS0281;Nguyen Hong Nga;35;Nam;34;B8;B;05/07/2025;Ðang làm vi?c;;6;750.000
+NS0282;Pham Minh Thuy;41;Nu;34;B8;B;20/12/2024;Ðang làm vi?c;;13;750.000
+NS0283;Nguyen Duc Thao;51;Nu;34;B8;B;10/11/2024;Ðã ngh? vi?c;06/05/2025;7;750.000
+NS0284;Le Thanh Lam;36;Nam;34;B8;B;24/06/2025;Ðang làm vi?c;;7;750.000
+NS0285;Pham Van Thi Manh;50;Nu;34;B8;B;16/04/2024;Ðang làm vi?c;;21;750.000
+NS0286;Do Minh Nam;38;Nu;35;B9;B;15/06/2024;Ðang làm vi?c;;19;750.000
+NS0287;Pham Ngoc Tam;54;Nu;35;B9;B;27/03/2025;Ðang làm vi?c;;10;750.000
+NS0288;Nguyen Van Thi Mai;53;Nam;35;B9;B;24/11/2024;Ðang làm vi?c;;14;750.000
+NS0289;Do Thi Giang;40;Nam;35;B9;B;30/07/2024;Ðang làm vi?c;;18;750.000
+NS0290;Do Ngoc Hanh;50;Nam;35;B9;B;29/09/2025;Ðã ngh? vi?c;17/10/2025;2;750.000
+NS0291;Le Thi Kim Xuan;50;Nam;35;B9;B;24/03/2024;Ðang làm vi?c;;22;750.000
+NS0292;Hoang Van Yen;49;Nam;35;B9;B;07/12/2024;Ðang làm vi?c;;13;750.000
+NS0293;Hoang Gia Y;42;Nam;35;B9;B;21/06/2024;Ðang làm vi?c;;19;750.000
+NS0294;Tran Hong Thuy;48;Nam;35;B9;B;06/07/2024;Ðã ngh? vi?c;14/10/2025;16;750.000
+NS0295;Le Minh My;50;Nu;36;B10;B;23/10/2024;Ðang làm vi?c;;15;750.000
+NS0296;Vo Hong Huy;52;Nam;36;B10;B;25/07/2024;Ðang làm vi?c;;18;750.000
+NS0297;Dang Thi Phat;54;Nam;36;B10;B;16/07/2024;Ðã ngh? vi?c;14/07/2025;13;750.000
+NS0298;Vo Thanh Vinh;37;Nam;36;B10;B;18/05/2024;Ðang làm vi?c;;20;750.000
+NS0299;Hoang Hong Binh;38;Nam;36;B10;B;16/02/2025;Ðang làm vi?c;;11;750.000
+NS0300;Do Hong Khanh;42;Nu;36;B10;B;01/04/2025;Ðang làm vi?c;;9;750.000
+NS0301;Le Van An;55;Nu;36;B10;B;30/03/2025;Ðang làm vi?c;;10;750.000
+NS0302;Hoang Gia Dat;43;Nam;36;B10;B;14/02/2025;Ðang làm vi?c;;11;750.000
+NS0303;Huynh Van Dat;51;Nam;37;B11;B;30/07/2025;Ðã ngh? vi?c;09/12/2025;6;750.000
+NS0304;Pham Quoc An;54;Nam;37;B11;B;06/10/2024;Ðang làm vi?c;;15;750.000
+NS0305;Nguyen Hong Dat;47;Nam;37;B11;B;10/07/2024;Ðã ngh? vi?c;25/09/2025;15;750.000
+NS0306;Bui Gia Chi;54;Nam;37;B11;B;09/05/2024;Ðang làm vi?c;;20;750.000
+NS0307;Tran Quoc Huy;37;Nam;37;B11;B;16/08/2025;Ðang làm vi?c;;5;750.000
+NS0308;Bui Minh Trang;54;Nu;37;B11;B;03/03/2024;Ðang làm vi?c;;22;750.000
+NS0309;Tran Thi Hieu;41;Nam;37;B11;B;07/06/2025;Ðang làm vi?c;;7;750.000
+NS0310;Nguyen Anh Lam;49;Nu;37;B11;B;21/06/2024;Ðang làm vi?c;;19;750.000
+NS0311;Tran Thi Quang;43;Nam;37;B11;B;30/12/2024;Ðang làm vi?c;;13;750.000
+NS0312;Le Van Xuan;49;Nam;38;B12;B;24/06/2025;Ðang làm vi?c;;7;750.000
+NS0313;Vo Minh Tam;43;Nam;38;B12;B;02/11/2024;Ðang làm vi?c;;14;750.000
+NS0314;Nguyen Hong Tam;42;Nam;38;B12;B;22/12/2024;Ðang làm vi?c;;13;750.000
+NS0315;Do Anh Quang;53;Nam;38;B12;B;11/07/2025;Ðang làm vi?c;;6;750.000
+NS0316;Tran Hong Lam;38;Nam;38;B12;B;06/09/2024;Ðang làm vi?c;;16;750.000
+NS0317;Nguyen Ngoc Xuan;36;Nam;38;B12;B;19/05/2025;Ðang làm vi?c;;8;750.000
+NS0318;Vo Gia Thien;39;Nam;38;B12;B;10/06/2024;Ðang làm vi?c;;19;750.000
+NS0319;Hoang Ngoc Khanh;38;Nu;38;B12;B;24/04/2025;Ðang làm vi?c;;9;750.000
+NS0320;Le Thi Thien;52;Nu;38;B12;B;15/04/2025;Ðã ngh? vi?c;19/08/2025;5;750.000
+NS0321;Le Van Vinh;43;Nam;39;B13;B;25/06/2024;Ðã ngh? vi?c;23/05/2025;12;750.000
+NS0322;Bui Quoc Quang;41;Nu;39;B13;B;05/01/2024;Ðã ngh? vi?c;13/06/2025;18;750.000
+NS0323;Bui Quoc Y;44;Nu;39;B13;B;17/03/2024;Ðã ngh? vi?c;13/09/2025;19;750.000
+NS0324;Le Thanh Hanh;47;Nu;39;B13;B;22/06/2024;Ðang làm vi?c;;19;750.000
+NS0325;Tran Hong My;42;Nu;39;B13;B;09/12/2024;Ðang làm vi?c;;13;750.000
+NS0326;Vo Thanh Nga;41;Nam;39;B13;B;22/06/2024;Ðã ngh? vi?c;06/03/2025;10;750.000
+NS0327;Tran Hong Xuan;50;Nam;39;B13;B;04/01/2025;Ðang làm vi?c;;12;750.000
+NS0328;Vo Thanh Hoa;51;Nu;39;B13;B;13/03/2025;Ðang làm vi?c;;10;750.000
+NS0329;Do Thi Kim Hieu;49;Nu;40;B14;B;26/06/2024;Ðang làm vi?c;;19;750.000
+NS0330;Pham Ngoc Thuy;45;Nam;40;B14;B;25/07/2024;Ðang làm vi?c;;18;750.000
+NS0331;Hoang Minh Mai;46;Nam;40;B14;B;11/10/2024;Ðang làm vi?c;;15;750.000
+NS0332;Pham Ngoc Chi;53;Nam;40;B14;B;05/09/2024;Ðang làm vi?c;;16;750.000
+NS0333;Le Minh Y;42;Nam;40;B14;B;14/03/2024;Ðang làm vi?c;;22;750.000
+NS0334;Tran Duc Ngan;54;Nu;40;B14;B;27/10/2024;Ðang làm vi?c;;15;750.000
+NS0335;Huynh Van Thi Dung;55;Nam;40;B14;B;13/09/2024;Ðang làm vi?c;;16;750.000
+NS0336;Le Thi Kim Long;47;Nam;40;B14;B;15/01/2025;Ðang làm vi?c;;12;750.000
+NS0337;Hoang Thi Kim Lam;54;Nam;40;B14;B;20/03/2025;Ðang làm vi?c;;10;750.000
+NS0338;Pham Gia Y;49;Nam;41;B15;B;15/04/2025;Ðang làm vi?c;;9;750.000
+NS0339;Hoang Van Long;51;Nam;41;B15;B;30/06/2025;Ðang làm vi?c;;7;750.000
+NS0340;Huynh Van Thi Y;37;Nam;41;B15;B;13/07/2025;Ðang làm vi?c;;6;750.000
+NS0341;Bui Quoc Linh;39;Nu;41;B15;B;15/05/2024;Ðang làm vi?c;;20;750.000
+NS0342;Hoang Gia Huy;52;Nam;41;B15;B;28/07/2024;Ðang làm vi?c;;18;750.000
+NS0343;Hoang Gia Phuong;37;Nam;41;B15;B;10/11/2024;Ðã ngh? vi?c;19/04/2025;6;750.000
+NS0344;Tran Thanh Binh;50;Nam;41;B15;B;03/02/2025;Ðang làm vi?c;;11;750.000
+NS0345;Bui Ngoc Long;47;Nam;41;B15;B;08/10/2024;Ðã ngh? vi?c;03/04/2025;7;750.000
+NS0346;Hoang Ngoc Trang;44;Nam;42;B16;B;07/10/2024;Ðã ngh? vi?c;04/07/2025;10;750.000
+NS0347;Dang Thanh An;41;Nu;42;B16;B;25/01/2025;Ðã ngh? vi?c;30/05/2025;5;750.000
+NS0348;Huynh Minh Xuan;46;Nam;42;B16;B;17/03/2024;Ðang làm vi?c;;22;750.000
+NS0349;Le Thi Kim Mai;40;Nu;42;B16;B;02/12/2024;Ðang làm vi?c;;13;750.000
+NS0350;Do Gia Kiet;35;Nam;42;B16;B;16/01/2025;Ðang làm vi?c;;12;750.000
+NS0351;Do Gia Vinh;39;Nam;42;B16;B;18/04/2024;Ðang làm vi?c;;21;750.000
+NS0352;Do Quoc Vy;52;Nu;42;B16;B;12/05/2025;Ðang làm vi?c;;8;750.000
+NS0353;Dang Duc Nhi;55;Nam;42;B16;B;28/10/2025;Ðã ngh? vi?c;05/12/2025;3;750.000
+NS0354;Nguyen Thi Dung;54;Nu;42;B16;B;20/08/2024;Ðang làm vi?c;;17;750.000
+NS0355;Pham Thi Kim Hieu;36;Nam;43;B17;B;27/09/2025;Ðã ngh? vi?c;17/12/2025;4;750.000
+NS0356;Dang Hong Cuong;37;Nam;43;B17;B;01/10/2024;Ðang làm vi?c;;15;750.000
+NS0357;Tran Thi Kiet;44;Nam;43;B17;B;02/10/2024;Ðang làm vi?c;;15;750.000
+NS0358;Nguyen Quoc Long;53;Nam;43;B17;B;20/02/2025;Ðang làm vi?c;;11;750.000
+NS0359;Vo Ngoc Mai;39;Nam;43;B17;B;14/10/2024;Ðang làm vi?c;;15;750.000
+NS0360;Huynh Minh Hieu;44;Nam;43;B17;B;03/10/2024;Ðang làm vi?c;;15;750.000
+NS0361;Bui Quoc Hieu;45;Nam;43;B17;B;26/03/2025;Ðang làm vi?c;;10;750.000
+NS0362;Pham Van Vy;49;Nam;43;B17;B;04/07/2025;Ðã ngh? vi?c;16/11/2025;5;750.000
+NS0363;Do Hong Dung;54;Nam;43;B17;B;14/06/2024;Ðã ngh? vi?c;13/10/2025;17;750.000
+NS0364;Do Van Thi Dung;44;Nam;44;B18;B;21/03/2025;Ðang làm vi?c;;10;750.000
+NS0365;Nguyen Hong An;52;Nam;44;B18;B;05/10/2024;Ðang làm vi?c;;15;750.000
+NS0366;Pham Thanh Phat;39;Nam;44;B18;B;12/03/2025;Ðang làm vi?c;;10;750.000
+NS0367;Vo Duc Nam;51;Nam;44;B18;B;21/03/2024;Ðang làm vi?c;;22;750.000
+NS0368;Tran Ngoc Tuan;37;Nu;44;B18;B;23/06/2024;Ðã ngh? vi?c;19/07/2025;14;750.000
+NS0369;Dang Duc Dung;36;Nam;44;B18;B;03/01/2024;Ðang làm vi?c;;24;750.000
+NS0370;Hoang Ngoc Xuan;37;Nam;44;B18;B;04/07/2024;Ðang làm vi?c;;18;750.000
+NS0371;Vo Anh Son;41;Nam;44;B18;B;29/09/2025;Ðã ngh? vi?c;13/11/2025;3;750.000
+NS0372;Tran Anh Thao;48;Nam;45;B19;B;01/11/2024;Ðang làm vi?c;;14;750.000
+NS0373;Dang Thi Long;55;Nu;45;B19;B;28/06/2024;Ðã ngh? vi?c;15/08/2025;15;750.000
+NS0374;Tran Van Thi Khanh;36;Nu;45;B19;B;06/05/2024;Ðã ngh? vi?c;15/08/2025;16;750.000
+NS0375;Pham Van Thi Quang;36;Nu;45;B19;B;30/05/2025;Ðang làm vi?c;;8;750.000
+NS0376;Huynh Minh My;46;Nam;45;B19;B;15/02/2025;Ðang làm vi?c;;11;750.000
+NS0377;Bui Thanh Hanh;42;Nam;45;B19;B;03/08/2025;Ðã ngh? vi?c;02/10/2025;3;750.000
+NS0378;Tran Ngoc Long;37;Nam;45;B19;B;14/02/2025;Ðang làm vi?c;;11;750.000
+NS0379;Huynh Van Thi Cuong;43;Nam;45;B19;B;16/01/2025;Ðã ngh? vi?c;06/11/2025;11;750.000
+NS0380;Dang Ngoc Phuong;55;Nam;46;B20;B;16/01/2024;Ðang làm vi?c;;24;750.000
+NS0381;Huynh Gia Manh;41;Nam;46;B20;B;28/11/2024;Ðang làm vi?c;;14;750.000
+NS0382;Dang Quoc Phuong;53;Nam;46;B20;B;14/05/2025;Ðang làm vi?c;;8;750.000
+NS0383;Vo Van Thi Giang;49;Nam;46;B20;B;16/04/2025;Ðã ngh? vi?c;14/08/2025;5;750.000
+NS0384;Dang Duc Son;40;Nam;46;B20;B;08/08/2024;Ðang làm vi?c;;17;750.000
+NS0385;Dang Anh Ngan;39;Nam;46;B20;B;07/09/2024;Ðang làm vi?c;;16;750.000
+NS0386;Huynh Ngoc Thao;42;Nu;46;B20;B;07/01/2025;Ðang làm vi?c;;12;750.000
+NS0387;Nguyen Minh Tuan;42;Nu;46;B20;B;25/07/2024;Ðã ngh? vi?c;15/11/2025;17;750.000
+NS0388;Le Gia Cuong;47;Nu;46;B20;B;29/07/2024;Ðang làm vi?c;;18;750.000
+NS0389;Do Thi Kim Son;43;Nu;47;B21;B;20/07/2024;Ðang làm vi?c;;18;750.000
+NS0390;Le Duc Nhi;46;Nu;47;B21;B;24/02/2025;Ðã ngh? vi?c;25/03/2025;2;750.000
+NS0391;Le Thi Kim Yen;55;Nu;47;B21;B;15/05/2025;Ðang làm vi?c;;8;750.000
+NS0392;Hoang Minh Thao;50;Nu;47;B21;B;01/11/2024;Ðang làm vi?c;;14;750.000
+NS0393;Do Quoc An;52;Nam;47;B21;B;21/01/2024;Ðang làm vi?c;;24;750.000
+NS0394;Le Van Thi Tuan;44;Nu;47;B21;B;10/08/2025;Ðang làm vi?c;;5;750.000
+NS0395;Pham Van Thi Cuong;46;Nam;47;B21;B;11/01/2024;Ðã ngh? vi?c;01/03/2025;15;750.000
+NS0396;Bui Hong Khanh;50;Nu;47;B21;B;21/09/2024;Ðã ngh? vi?c;27/12/2025;16;750.000
+NS0397;Bui Thi Hanh;45;Nam;48;B22;B;30/06/2024;Ðang làm vi?c;;19;750.000
+NS0398;Huynh Thanh Hanh;43;Nu;48;B22;B;10/02/2024;Ðã ngh? vi?c;30/03/2025;14;750.000
+NS0399;Hoang Anh Phat;54;Nu;48;B22;B;27/08/2025;Ðang làm vi?c;;5;750.000
+NS0400;Nguyen Ngoc Chi;49;Nu;48;B22;B;26/09/2025;Ðang làm vi?c;;4;750.000
+NS0401;Le Thi Kim Binh;47;Nam;48;B22;B;03/02/2025;Ðang làm vi?c;;11;750.000
+NS0402;Vo Anh Binh;45;Nam;48;B22;B;07/07/2025;Ðang làm vi?c;;6;750.000
+NS0403;Huynh Gia Hieu;45;Nu;48;B22;B;14/01/2025;Ðã ngh? vi?c;16/03/2025;3;750.000
+NS0404;Huynh Anh Tam;55;Nam;48;B22;B;01/04/2024;Ðang làm vi?c;;21;750.000
+NS0405;Hoang Minh Chi;35;Nam;49;B23;B;03/06/2024;Ðã ngh? vi?c;25/12/2025;19;750.000
+NS0406;Huynh Minh Kiet;43;Nam;49;B23;B;13/08/2024;Ðang làm vi?c;;17;750.000
+NS0407;Tran Minh Long;53;Nu;49;B23;B;06/06/2024;Ðang làm vi?c;;19;750.000
+NS0408;Vo Thanh Cuong;39;Nam;49;B23;B;04/04/2024;Ðang làm vi?c;;21;750.000
+NS0409;Le Thanh Yen;41;Nam;49;B23;B;24/08/2025;Ðang làm vi?c;;5;750.000
+NS0410;Huynh Thanh Thuy;52;Nam;49;B23;B;12/02/2024;Ðã ngh? vi?c;01/11/2025;22;750.000
+NS0411;Do Ngoc An;40;Nu;49;B23;B;26/05/2024;Ðã ngh? vi?c;08/09/2025;17;750.000
+NS0412;Huynh Anh Kiet;38;Nam;49;B23;B;04/01/2025;Ðang làm vi?c;;12;750.000
+NS0413;Bui Duc Tam;41;Nu;50;B24;B;12/01/2025;Ðang làm vi?c;;12;750.000
+NS0414;Nguyen Thi Phat;39;Nam;50;B24;B;25/04/2025;Ðang làm vi?c;;9;750.000
+NS0415;Bui Van Manh;45;Nam;50;B24;B;08/04/2025;Ðang làm vi?c;;9;750.000
+NS0416;Pham Thi Nga;52;Nam;50;B24;B;27/09/2024;Ðã ngh? vi?c;11/12/2025;16;750.000
+NS0417;Nguyen Minh Ngan;47;Nam;50;B24;B;25/10/2024;Ðang làm vi?c;;15;750.000
+NS0418;Do Anh Dat;53;Nam;50;B24;B;25/03/2024;Ðang làm vi?c;;22;750.000
+NS0419;Hoang Gia An;48;Nam;50;B24;B;28/04/2024;Ðang làm vi?c;;21;750.000
+NS0420;Huynh Duc Bao;38;Nam;50;B24;B;23/03/2025;Ðã ngh? vi?c;02/08/2025;6;750.000
+NS0421;Tran Van Thi Thien;53;Nam;51;C1;C;01/07/2024;Ðang làm vi?c;;18;750.000
+NS0422;Bui Gia Ngan;50;Nu;51;C1;C;27/06/2024;Ðang làm vi?c;;19;750.000
+NS0423;Do Hong Vy;51;Nu;51;C1;C;28/01/2025;Ðã ngh? vi?c;22/06/2025;6;750.000
+NS0424;Nguyen Van Thi Bao;48;Nu;51;C1;C;10/06/2024;Ðang làm vi?c;;19;750.000
+NS0425;Nguyen Ngoc Huy;51;Nam;51;C1;C;13/01/2025;Ðang làm vi?c;;12;750.000
+NS0426;Pham Van Ngan;44;Nam;51;C1;C;26/03/2025;Ðang làm vi?c;;10;750.000
+NS0427;Do Minh Cuong;55;Nam;51;C1;C;01/12/2024;Ðang làm vi?c;;13;750.000
+NS0428;Vo Van Ngan;49;Nam;51;C1;C;17/06/2024;Ðang làm vi?c;;19;750.000
+NS0429;Vo Minh Quang;47;Nam;52;C2;C;30/06/2025;Ðang làm vi?c;;7;750.000
+NS0430;Dang Thi Kim An;45;Nam;52;C2;C;27/12/2024;Ðang làm vi?c;;13;750.000
+NS0431;Tran Ngoc Khanh;46;Nam;52;C2;C;30/09/2025;Ðang làm vi?c;;4;750.000
+NS0432;Dang Hong Nhi;55;Nam;52;C2;C;21/09/2025;Ðang làm vi?c;;4;750.000
+NS0433;Do Anh Manh;52;Nu;52;C2;C;02/03/2024;Ðã ngh? vi?c;08/08/2025;18;750.000
+NS0434;Do Hong An;55;Nam;52;C2;C;25/11/2024;Ðang làm vi?c;;14;750.000
+NS0435;Bui Anh Dat;45;Nam;52;C2;C;13/02/2024;Ðang làm vi?c;;23;750.000
+NS0436;Huynh Thi Yen;37;Nu;52;C2;C;14/11/2024;Ðã ngh? vi?c;13/08/2025;10;750.000
+NS0437;Pham Quoc Vy;39;Nu;53;C3;C;04/03/2025;Ðang làm vi?c;;10;750.000
+NS0438;Huynh Thanh Lam;41;Nu;53;C3;C;03/01/2024;Ðang làm vi?c;;24;750.000
+NS0439;Le Ngoc Linh;36;Nam;53;C3;C;13/11/2024;Ðang làm vi?c;;14;750.000
+NS0440;Dang Minh An;38;Nam;53;C3;C;13/04/2024;Ðang làm vi?c;;21;750.000
+NS0441;Hoang Van Dung;44;Nam;53;C3;C;11/10/2024;Ðã ngh? vi?c;18/12/2025;15;750.000
+NS0442;Nguyen Thi Kim Hieu;48;Nam;53;C3;C;17/02/2024;Ðang làm vi?c;;23;750.000
+NS0443;Le Ngoc Bao;49;Nam;53;C3;C;26/10/2025;Ðang làm vi?c;;3;750.000
+NS0444;Do Ngoc Yen;40;Nam;53;C3;C;24/05/2024;Ðã ngh? vi?c;03/08/2025;16;750.000
+NS0445;Huynh Anh Phat;41;Nu;54;C4;C;22/04/2024;Ðã ngh? vi?c;12/09/2025;18;750.000
+NS0446;Pham Anh Long;37;Nam;54;C4;C;13/02/2024;Ðang làm vi?c;;23;750.000
+NS0447;Do Duc Y;51;Nam;54;C4;C;12/11/2024;Ðã ngh? vi?c;26/11/2025;13;750.000
+NS0448;Pham Quoc Tam;45;Nam;54;C4;C;26/02/2025;Ðã ngh? vi?c;14/04/2025;3;750.000
+NS0449;Huynh Gia Hoa;43;Nam;54;C4;C;06/01/2025;Ðang làm vi?c;;12;750.000
+NS0450;Bui Ngoc Tam;55;Nam;54;C4;C;21/06/2024;Ðang làm vi?c;;19;750.000
+NS0451;Pham Duc Bao;45;Nam;54;C4;C;17/02/2024;Ðang làm vi?c;;23;750.000
+NS0452;Huynh Duc Khanh;35;Nam;54;C4;C;17/01/2024;Ðang làm vi?c;;24;750.000
+NS0453;Le Hong Binh;54;Nam;55;C5;C;04/01/2025;Ðã ngh? vi?c;11/12/2025;12;750.000
+NS0454;Pham Hong Cuong;40;Nam;55;C5;C;10/01/2024;Ðang làm vi?c;;24;750.000
+NS0455;Dang Duc Kiet;53;Nam;55;C5;C;24/01/2025;Ðang làm vi?c;;12;750.000
+NS0456;Pham Gia Lam;41;Nu;55;C5;C;26/01/2025;Ðang làm vi?c;;12;750.000
+NS0457;Bui Hong Hieu;54;Nu;55;C5;C;07/02/2025;Ðang làm vi?c;;11;750.000
+NS0458;Huynh Van Vinh;38;Nam;55;C5;C;24/09/2024;Ðang làm vi?c;;16;750.000
+NS0459;Dang Ngoc Tam;44;Nu;55;C5;C;23/09/2024;Ðang làm vi?c;;16;750.000
+NS0460;Huynh Van Thao;52;Nam;55;C5;C;29/11/2024;Ðã ngh? vi?c;09/05/2025;7;750.000
+NS0461;Huynh Ngoc Kiet;40;Nam;56;C6;C;18/03/2024;Ðang làm vi?c;;22;750.000
+NS0462;Le Quoc Yen;49;Nam;56;C6;C;24/06/2024;Ðang làm vi?c;;19;750.000
+NS0463;Hoang Hong Linh;36;Nu;56;C6;C;27/10/2025;Ðang làm vi?c;;3;750.000
+NS0464;Huynh Hong An;55;Nu;56;C6;C;21/09/2025;Ðang làm vi?c;;4;750.000
+NS0465;Tran Ngoc Hoa;35;Nam;56;C6;C;09/03/2024;Ðang làm vi?c;;22;750.000
+NS0466;Huynh Van Y;37;Nam;56;C6;C;18/06/2024;Ðã ngh? vi?c;03/03/2025;10;750.000
+NS0467;Tran Minh An;52;Nam;56;C6;C;14/03/2025;Ðang làm vi?c;;10;750.000
+NS0468;Huynh Van Chi;44;Nu;56;C6;C;22/01/2025;Ðã ngh? vi?c;13/03/2025;3;750.000
+NS0469;Pham Ngoc Oanh;49;Nam;56;C6;C;13/08/2024;Ðang làm vi?c;;17;750.000
+NS0470;Le Anh Nhi;55;Nam;57;C7;C;11/02/2024;Ðang làm vi?c;;23;750.000
+NS0471;Bui Duc Oanh;50;Nam;57;C7;C;05/05/2024;Ðang làm vi?c;;20;750.000
+NS0472;Nguyen Anh Thuy;54;Nu;57;C7;C;02/07/2024;Ðang làm vi?c;;18;750.000
+NS0473;Pham Thi Kim Dung;47;Nu;57;C7;C;12/09/2024;Ðang làm vi?c;;16;750.000
+NS0474;Le Ngoc Phat;52;Nu;57;C7;C;04/07/2024;Ðang làm vi?c;;18;750.000
+NS0475;Do Thi Bao;42;Nam;57;C7;C;14/02/2024;Ðang làm vi?c;;23;750.000
+NS0476;Pham Hong Nhi;42;Nam;57;C7;C;31/03/2025;Ðang làm vi?c;;10;750.000
+NS0477;Do Duc Nam;43;Nam;57;C7;C;11/04/2024;Ðang làm vi?c;;21;750.000
+NS0478;Le Gia Lam;44;Nam;57;C7;C;13/01/2024;Ðang làm vi?c;;24;750.000
+NS0479;Do Thi Kiet;38;Nu;58;C8;C;08/05/2024;Ðang làm vi?c;;20;750.000
+NS0480;Bui Thi Oanh;52;Nam;58;C8;C;30/09/2025;Ðang làm vi?c;;4;750.000
+NS0481;Nguyen Gia Binh;44;Nam;58;C8;C;15/07/2024;Ðang làm vi?c;;18;750.000
+NS0482;Nguyen Thanh Hanh;43;Nam;58;C8;C;10/12/2024;Ðang làm vi?c;;13;750.000
+NS0483;Bui Van Thi Tuan;41;Nam;58;C8;C;26/07/2025;Ðã ngh? vi?c;25/11/2025;5;750.000
+NS0484;Do Duc Khanh;47;Nu;58;C8;C;31/12/2024;Ðang làm vi?c;;13;750.000
+NS0485;Huynh Thi Kim Hieu;46;Nam;58;C8;C;02/04/2024;Ðang làm vi?c;;21;750.000
+NS0486;Le Thanh My;38;Nam;58;C8;C;15/04/2025;Ðã ngh? vi?c;13/07/2025;4;750.000
+NS0487;Nguyen Thanh Khanh;53;Nu;59;C9;C;12/04/2025;Ðang làm vi?c;;9;750.000
+NS0488;Vo Gia Ngan;54;Nam;59;C9;C;19/02/2024;Ðang làm vi?c;;23;750.000
+NS0489;Huynh Minh Long;49;Nu;59;C9;C;22/06/2025;Ðang làm vi?c;;7;750.000
+NS0490;Dang Minh Trang;47;Nu;59;C9;C;12/07/2025;Ðã ngh? vi?c;10/11/2025;5;750.000
+NS0491;Huynh Hong Chi;37;Nam;59;C9;C;30/04/2025;Ðã ngh? vi?c;07/08/2025;5;750.000
+NS0492;Hoang Gia Lam;45;Nam;59;C9;C;19/07/2025;Ðang làm vi?c;;6;750.000
+NS0493;Nguyen Ngoc Hanh;40;Nam;59;C9;C;23/08/2024;Ðang làm vi?c;;17;750.000
+NS0494;Le Ngoc Nga;37;Nu;59;C9;C;26/10/2024;Ðang làm vi?c;;15;750.000
+NS0495;Dang Thi Kim Chi;44;Nam;59;C9;C;22/02/2025;Ðã ngh? vi?c;27/08/2025;7;750.000
+NS0496;Huynh Van Ngan;41;Nam;60;C10;C;17/10/2024;Ðang làm vi?c;;15;750.000
+NS0497;Bui Thi Kim Thien;55;Nam;60;C10;C;04/10/2025;Ðang làm vi?c;;3;750.000
+NS0498;Pham Thi Kim Phat;50;Nu;60;C10;C;17/07/2025;Ðang làm vi?c;;6;750.000
+NS0499;Huynh Duc Cuong;49;Nam;60;C10;C;12/11/2024;Ðã ngh? vi?c;10/05/2025;7;750.000
+NS0500;Le Quoc Son;50;Nu;60;C10;C;02/01/2025;Ðang làm vi?c;;12;750.000
+NS0501;Bui Van Thi Binh;49;Nu;60;C10;C;30/05/2024;Ðang làm vi?c;;20;750.000
+NS0502;Huynh Thanh Phat;35;Nam;60;C10;C;27/01/2024;Ðang làm vi?c;;24;750.000
+NS0503;Bui Duc Hoa;37;Nam;60;C10;C;19/05/2025;Ðang làm vi?c;;8;750.000
+NS0504;Vo Anh Hieu;51;Nam;60;C10;C;26/10/2025;Ðang làm vi?c;;3;750.000
+NS0505;Tran Thi Kim Giang;38;Nu;61;C11;C;04/07/2024;Ðang làm vi?c;;18;750.000
+NS0506;Huynh Ngoc Dung;36;Nu;61;C11;C;23/06/2025;Ðang làm vi?c;;7;750.000
+NS0507;Pham Quoc Ngan;38;Nam;61;C11;C;31/12/2024;Ðang làm vi?c;;13;750.000
+NS0508;Hoang Van Thi Mai;35;Nam;61;C11;C;23/06/2025;Ðang làm vi?c;;7;750.000
+NS0509;Le Minh Tuan;47;Nu;61;C11;C;22/04/2025;Ðang làm vi?c;;9;750.000
+NS0510;Vo Hong Mai;53;Nam;61;C11;C;22/10/2025;Ðang làm vi?c;;3;750.000
+NS0511;Tran Thi Kim Nam;46;Nam;61;C11;C;14/04/2024;Ðã ngh? vi?c;23/06/2025;15;750.000
+NS0512;Bui Thanh Khanh;37;Nu;61;C11;C;25/08/2025;Ðang làm vi?c;;5;750.000
+NS0513;Hoang Ngoc Tuan;39;Nu;62;C12;C;06/06/2024;Ðang làm vi?c;;19;750.000
+NS0514;Dang Ngoc My;55;Nu;62;C12;C;25/03/2024;Ðang làm vi?c;;22;750.000
+NS0515;Hoang Van Thi Yen;48;Nu;62;C12;C;26/07/2024;Ðang làm vi?c;;18;750.000
+NS0516;Le Thi Kim Manh;43;Nu;62;C12;C;07/06/2025;Ðang làm vi?c;;7;750.000
+NS0517;Tran Van Thi Bao;55;Nam;62;C12;C;02/05/2025;Ðang làm vi?c;;8;750.000
+NS0518;Vo Van Hanh;37;Nu;62;C12;C;06/06/2024;Ðang làm vi?c;;19;750.000
+NS0519;Vo Thi Phat;38;Nam;62;C12;C;28/08/2024;Ðang làm vi?c;;17;750.000
+NS0520;Nguyen Ngoc Khanh;52;Nam;62;C12;C;14/03/2024;Ðã ngh? vi?c;13/10/2025;20;750.000
+NS0521;Dang Van Trang;44;Nam;63;C13;C;06/06/2024;Ðã ngh? vi?c;27/08/2025;15;750.000
+NS0522;Bui Duc Mai;45;Nam;63;C13;C;21/08/2025;Ðã ngh? vi?c;01/09/2025;2;750.000
+NS0523;Tran Ngoc Tam;46;Nu;63;C13;C;11/06/2025;Ðang làm vi?c;;7;750.000
+NS0524;Nguyen Duc Mai;53;Nam;63;C13;C;25/06/2025;Ðang làm vi?c;;7;750.000
+NS0525;Dang Thi Kim Nhi;44;Nu;63;C13;C;31/05/2024;Ðã ngh? vi?c;31/07/2025;15;750.000
+NS0526;Bui Van Thi Dat;54;Nam;63;C13;C;30/10/2025;Ðang làm vi?c;;3;750.000
+NS0527;Dang Minh Nam;43;Nam;63;C13;C;31/01/2025;Ðã ngh? vi?c;14/08/2025;8;750.000
+NS0528;Huynh Van Manh;36;Nam;63;C13;C;16/08/2025;Ðang làm vi?c;;5;750.000
+NS0529;Le Duc Cuong;51;Nam;64;C14;C;17/04/2024;Ðã ngh? vi?c;23/11/2025;20;750.000
+NS0530;Pham Anh Dung;43;Nam;64;C14;C;14/10/2024;Ðang làm vi?c;;15;750.000
+NS0531;Vo Minh Dat;49;Nu;64;C14;C;25/07/2025;Ðang làm vi?c;;6;750.000
+NS0532;Hoang Duc Kiet;53;Nu;64;C14;C;30/01/2025;Ðang làm vi?c;;12;750.000
+NS0533;Tran Quoc Bao;55;Nam;64;C14;C;01/07/2025;Ðang làm vi?c;;6;750.000
+NS0534;Bui Thanh Tuan;35;Nam;64;C14;C;07/04/2024;Ðang làm vi?c;;21;750.000
+NS0535;Tran Van Chi;48;Nu;64;C14;C;04/12/2024;Ðã ngh? vi?c;03/12/2025;13;750.000
+NS0536;Dang Anh Nhi;39;Nam;64;C14;C;19/02/2025;Ðang làm vi?c;;11;750.000
+NS0537;Vo Anh Dat;49;Nam;65;C15;C;02/10/2025;Ðang làm vi?c;;3;750.000
+NS0538;Hoang Quoc Nhi;42;Nu;65;C15;C;05/07/2024;Ðang làm vi?c;;18;750.000
+NS0539;Do Ngoc Quang;43;Nam;65;C15;C;03/10/2025;Ðã ngh? vi?c;19/11/2025;2;750.000
+NS0540;Tran Quoc Kiet;50;Nu;65;C15;C;11/12/2024;Ðang làm vi?c;;13;750.000
+NS0541;Hoang Minh Oanh;41;Nu;65;C15;C;18/12/2024;Ðang làm vi?c;;13;750.000
+NS0542;Tran Duc Thien;43;Nam;65;C15;C;13/01/2025;Ðã ngh? vi?c;23/08/2025;8;750.000
+NS0543;Le Thi Xuan;46;Nu;65;C15;C;15/04/2025;Ðã ngh? vi?c;15/08/2025;5;750.000
+NS0544;Hoang Quoc Dat;41;Nam;65;C15;C;29/10/2024;Ðang làm vi?c;;15;750.000
+NS0545;Vo Gia Phuong;37;Nam;66;C16;C;15/09/2025;Ðang làm vi?c;;4;750.000
+NS0546;Le Gia Thao;45;Nam;66;C16;C;01/07/2024;Ðang làm vi?c;;18;750.000
+NS0547;Huynh Thanh Kiet;36;Nam;66;C16;C;14/02/2024;Ðã ngh? vi?c;05/10/2025;21;750.000
+NS0548;Bui Thanh Oanh;38;Nu;66;C16;C;15/03/2024;Ðang làm vi?c;;22;750.000
+NS0549;Do Ngoc Thien;51;Nu;66;C16;C;21/06/2025;Ðang làm vi?c;;7;750.000
+NS0550;Nguyen Minh Giang;37;Nu;66;C16;C;28/08/2025;Ðang làm vi?c;;5;750.000
+NS0551;Dang Thi Giang;50;Nam;66;C16;C;23/05/2025;Ðang làm vi?c;;8;750.000
+NS0552;Le Thi Kim Vinh;37;Nam;66;C16;C;25/06/2024;Ðang làm vi?c;;19;750.000
+NS0553;Hoang Thi Kim Giang;44;Nam;67;C17;C;23/05/2025;Ðang làm vi?c;;8;750.000
+NS0554;Pham Van My;51;Nam;67;C17;C;13/03/2025;Ðã ngh? vi?c;06/08/2025;6;750.000
+NS0555;Hoang Minh Kiet;54;Nu;67;C17;C;11/10/2024;Ðang làm vi?c;;15;750.000
+NS0556;Hoang Duc Trang;48;Nam;67;C17;C;22/04/2024;Ðã ngh? vi?c;01/11/2025;20;750.000
+NS0557;Nguyen Hong Vy;46;Nam;67;C17;C;18/05/2024;Ðang làm vi?c;;20;750.000
+NS0558;Vo Ngoc Hanh;39;Nam;67;C17;C;19/03/2024;Ðang làm vi?c;;22;750.000
+NS0559;Huynh Van Vy;41;Nam;67;C17;C;20/11/2024;Ðang làm vi?c;;14;750.000
+NS0560;Vo Hong Chi;50;Nam;67;C17;C;21/05/2025;Ðang làm vi?c;;8;750.000
+NS0561;Pham Gia Tuan;52;Nu;68;C18;C;10/05/2025;Ðang làm vi?c;;8;750.000
+NS0562;Nguyen Thanh Linh;40;Nam;68;C18;C;04/11/2024;Ðã ngh? vi?c;31/03/2025;5;750.000
+NS0563;Le Minh Nam;39;Nu;68;C18;C;14/01/2024;Ðang làm vi?c;;24;750.000
+NS0564;Pham Van Thi Xuan;35;Nam;68;C18;C;24/08/2025;Ðang làm vi?c;;5;750.000
+NS0565;Tran Quoc Son;40;Nu;68;C18;C;27/10/2024;Ðã ngh? vi?c;06/09/2025;12;750.000
+NS0566;Pham Gia Huy;39;Nu;68;C18;C;13/10/2024;Ðang làm vi?c;;15;750.000
+NS0567;Pham Van Tam;35;Nam;68;C18;C;30/08/2025;Ðã ngh? vi?c;12/09/2025;2;750.000
+NS0568;Bui Van Mai;50;Nam;68;C18;C;29/04/2025;Ðã ngh? vi?c;08/05/2025;2;750.000
+NS0569;Dang Duc Phuong;53;Nu;69;C19;C;22/02/2024;Ðã ngh? vi?c;09/10/2025;21;750.000
+NS0570;Dang Hong Bao;53;Nam;69;C19;C;21/05/2025;Ðã ngh? vi?c;13/06/2025;2;750.000
+NS0571;Do Hong Nam;49;Nam;69;C19;C;11/11/2024;Ðang làm vi?c;;14;750.000
+NS0572;Pham Thi Xuan;50;Nu;69;C19;C;10/04/2025;Ðang làm vi?c;;9;750.000
+NS0573;Vo Van Quang;51;Nam;69;C19;C;25/02/2024;Ðang làm vi?c;;23;750.000
+NS0574;Do Thi Kim Vy;35;Nam;69;C19;C;01/08/2025;Ðã ngh? vi?c;14/08/2025;1;750.000
+NS0575;Hoang Van Tam;52;Nam;69;C19;C;18/09/2025;Ðã ngh? vi?c;05/12/2025;4;750.000
+NS0576;Huynh Thanh Huy;52;Nam;69;C19;C;20/10/2024;Ðang làm vi?c;;15;750.000
+NS0577;Pham Minh Vy;41;Nu;70;C20;C;08/04/2024;Ðang làm vi?c;;21;750.000
+NS0578;Huynh Ngoc Binh;52;Nam;70;C20;C;01/02/2025;Ðang làm vi?c;;11;750.000
+NS0579;Le Van Chi;45;Nam;70;C20;C;24/04/2024;Ðã ngh? vi?c;11/05/2025;14;750.000
+NS0580;Huynh Minh Thao;35;Nam;70;C20;C;15/08/2024;Ðang làm vi?c;;17;750.000
+NS0581;Hoang Hong Khanh;52;Nam;70;C20;C;27/04/2025;Ðang làm vi?c;;9;750.000
+NS0582;Do Gia Manh;45;Nu;70;C20;C;17/04/2025;Ðang làm vi?c;;9;750.000
+NS0583;Tran Duc Nga;54;Nam;70;C20;C;13/06/2025;Ðang làm vi?c;;7;750.000
+NS0584;Nguyen Thanh Trang;39;Nam;70;C20;C;20/07/2024;Ðang làm vi?c;;18;750.000
+NS0585;Nguyen Thi Kim Yen;40;Nu;71;C21;C;08/03/2025;Ðang làm vi?c;;10;750.000
+NS0586;Le Quoc Nam;41;Nu;71;C21;C;09/02/2024;Ðang làm vi?c;;23;750.000
+NS0587;Le Anh Thao;37;Nam;71;C21;C;06/07/2025;Ðang làm vi?c;;6;750.000
+NS0588;Vo Thi Kim Phat;44;Nu;71;C21;C;14/04/2025;Ðang làm vi?c;;9;750.000
+NS0589;Pham Hong Mai;36;Nu;71;C21;C;02/09/2025;Ðã ngh? vi?c;16/12/2025;4;750.000
+NS0590;Tran Ngoc Phat;46;Nu;71;C21;C;30/03/2024;Ðang làm vi?c;;22;750.000
+NS0591;Nguyen Thi Ngan;54;Nu;71;C21;C;30/07/2025;Ðang làm vi?c;;6;750.000
+NS0592;Le Gia Kiet;47;Nu;71;C21;C;12/02/2025;Ðang làm vi?c;;11;750.000
+NS0593;Hoang Thanh Giang;35;Nu;71;C21;C;21/09/2025;Ðang làm vi?c;;4;750.000
+NS0594;Tran Hong Thien;35;Nu;72;C22;C;10/08/2025;Ðang làm vi?c;;5;750.000
+NS0595;Nguyen Ngoc Vy;54;Nam;72;C22;C;03/09/2025;Ðang làm vi?c;;4;750.000
+NS0596;Dang Quoc Manh;53;Nam;72;C22;C;25/03/2024;Ðang làm vi?c;;22;750.000
+NS0597;Dang Ngoc Chi;44;Nu;72;C22;C;09/04/2024;Ðang làm vi?c;;21;750.000
+NS0598;Dang Thanh Quang;44;Nam;72;C22;C;08/04/2025;Ðang làm vi?c;;9;750.000
+NS0599;Nguyen Van Thi Binh;40;Nam;72;C22;C;16/09/2025;Ðang làm vi?c;;4;750.000
+NS0600;Tran Thanh Manh;49;Nam;72;C22;C;14/07/2025;Ðang làm vi?c;;6;750.000
+NS0601;Tran Van Hoa;53;Nam;72;C22;C;06/07/2024;Ðang làm vi?c;;18;750.000
+NS0602;Le Hong Khanh;52;Nam;73;C23;C;11/07/2024;Ðang làm vi?c;;18;750.000
+NS0603;Huynh Gia Linh;47;Nu;73;C23;C;19/02/2024;Ðang làm vi?c;;23;750.000
+NS0604;Tran Gia Tam;45;Nu;73;C23;C;29/11/2024;Ðang làm vi?c;;14;750.000
+NS0605;Pham Quoc Y;52;Nam;73;C23;C;01/08/2025;Ðang làm vi?c;;5;750.000
+NS0606;Pham Hong Manh;49;Nu;73;C23;C;01/08/2024;Ðang làm vi?c;;17;750.000
+NS0607;Huynh Hong Cuong;42;Nam;73;C23;C;29/11/2024;Ðang làm vi?c;;14;750.000
+NS0608;Nguyen Hong Son;51;Nu;73;C23;C;11/09/2025;Ðang làm vi?c;;4;750.000
+NS0609;Hoang Van Huy;45;Nu;73;C23;C;05/09/2025;Ðang làm vi?c;;4;750.000
+NS0610;Dang Gia Vinh;55;Nam;74;C23;C;12/08/2024;Ðang làm vi?c;;17;750.000
+NS0611;Tran Quoc Trang;37;Nam;74;C23;C;08/02/2024;Ðang làm vi?c;;23;750.000
+NS0612;Bui Ngoc Nhi;50;Nam;74;C23;C;30/11/2024;Ðang làm vi?c;;14;750.000
+NS0613;Pham Van Binh;49;Nu;74;C23;C;27/06/2025;Ðang làm vi?c;;7;750.000
+NS0614;Huynh Thi Trang;35;Nam;74;C23;C;12/02/2024;Ðang làm vi?c;;23;750.000
+NS0615;Le Gia Hoa;40;Nu;74;C23;C;06/05/2024;Ðang làm vi?c;;20;750.000
+NS0616;Dang Gia Trang;42;Nu;74;C23;C;11/07/2025;Ðang làm vi?c;;6;750.000
+NS0617;Tran Van Cuong;41;Nu;74;C23;C;19/12/2024;Ðang làm vi?c;;13;750.000
+NS0618;Dang Hong Linh;43;Nam;75;D1;D;29/10/2024;Ðang làm vi?c;;15;750.000
+NS0619;Le Thi Phuong;49;Nam;75;D1;D;31/12/2024;Ðang làm vi?c;;13;750.000
+NS0620;Bui Gia Bao;54;Nam;75;D1;D;26/02/2025;Ðang làm vi?c;;11;750.000
+NS0621;Do Quoc Nam;53;Nu;75;D1;D;10/01/2025;Ðang làm vi?c;;12;750.000
+NS0622;Vo Gia Kiet;46;Nu;75;D1;D;04/06/2025;Ðã ngh? vi?c;10/11/2025;6;750.000
+NS0623;Le Thi Nga;37;Nam;75;D1;D;03/01/2024;Ðang làm vi?c;;24;750.000
+NS0624;Do Quoc Yen;51;Nu;75;D1;D;31/10/2024;Ðang làm vi?c;;15;750.000
+NS0625;Le Quoc Huy;44;Nam;75;D1;D;24/08/2024;Ðang làm vi?c;;17;750.000
+NS0626;Dang Quoc Long;50;Nam;76;D2;D;26/09/2025;Ðang làm vi?c;;4;750.000
+NS0627;Vo Gia Thao;51;Nu;76;D2;D;01/03/2025;Ðang làm vi?c;;10;750.000
+NS0628;Huynh Gia Ngan;41;Nam;76;D2;D;13/08/2024;Ðang làm vi?c;;17;750.000
+NS0629;Bui Hong Son;48;Nam;76;D2;D;28/07/2025;Ðang làm vi?c;;6;750.000
+NS0630;Vo Anh Nhi;49;Nam;76;D2;D;27/03/2025;Ðang làm vi?c;;10;750.000
+NS0631;Hoang Anh Son;53;Nu;76;D2;D;18/12/2024;Ðang làm vi?c;;13;750.000
+NS0632;Vo Duc Mai;52;Nu;76;D2;D;24/10/2025;Ðã ngh? vi?c;27/12/2025;3;750.000
+NS0633;Vo Hong Kiet;44;Nu;76;D2;D;06/11/2024;Ðang làm vi?c;;14;750.000
+NS0634;Vo Quoc Hanh;43;Nu;77;D3;D;21/10/2024;Ðã ngh? vi?c;10/10/2025;13;750.000
+NS0635;Hoang Thi Xuan;40;Nu;77;D3;D;05/12/2024;Ðang làm vi?c;;13;750.000
+NS0636;Pham Ngoc Manh;46;Nam;77;D3;D;18/01/2025;Ðã ngh? vi?c;01/06/2025;6;750.000
+NS0637;Nguyen Thi Tam;41;Nam;77;D3;D;06/04/2025;Ðang làm vi?c;;9;750.000
+NS0638;Pham Quoc Yen;42;Nu;77;D3;D;07/10/2025;Ðang làm vi?c;;3;750.000
+NS0639;Pham Van Thi Ngan;45;Nam;77;D3;D;30/09/2025;Ðang làm vi?c;;4;750.000
+NS0640;Tran Duc Thuy;40;Nam;77;D3;D;03/07/2025;Ðã ngh? vi?c;23/08/2025;2;750.000
+NS0641;Bui Thi Kim Chi;37;Nu;77;D3;D;09/10/2024;Ðang làm vi?c;;15;750.000
+NS0642;Bui Van Thi Long;48;Nu;78;D4;D;15/07/2025;Ðang làm vi?c;;6;750.000
+NS0643;Bui Duc Binh;40;Nam;78;D4;D;25/06/2025;Ðang làm vi?c;;7;750.000
+NS0644;Nguyen Hong Thao;48;Nam;78;D4;D;20/04/2024;Ðang làm vi?c;;21;750.000
+NS0645;Nguyen Van Hieu;36;Nu;78;D4;D;20/09/2024;Ðang làm vi?c;;16;750.000
+NS0646;Pham Duc Dat;39;Nam;78;D4;D;03/04/2024;Ðang làm vi?c;;21;750.000
+NS0647;Nguyen Gia Giang;51;Nam;78;D4;D;07/01/2025;Ðang làm vi?c;;12;750.000
+NS0648;Do Minh Ngan;42;Nam;78;D4;D;29/10/2025;Ðã ngh? vi?c;12/11/2025;2;750.000
+NS0649;Tran Quoc Mai;50;Nam;78;D4;D;30/10/2024;Ðã ngh? vi?c;06/03/2025;6;750.000
+NS0650;Bui Hong Vinh;54;Nu;78;D4;D;14/08/2025;Ðang làm vi?c;;5;750.000
+NS0651;Tran Minh Vy;47;Nam;79;D5;D;09/07/2025;Ðang làm vi?c;;6;750.000
+NS0652;Hoang Thanh Binh;40;Nam;79;D5;D;25/07/2024;Ðang làm vi?c;;18;750.000
+NS0653;Nguyen Gia Khanh;51;Nam;79;D5;D;24/10/2025;Ðang làm vi?c;;3;750.000
+NS0654;Hoang Thi Kim Trang;50;Nam;79;D5;D;12/10/2024;Ðang làm vi?c;;15;750.000
+NS0655;Do Van Huy;48;Nu;79;D5;D;27/01/2025;Ðã ngh? vi?c;29/10/2025;10;750.000
+NS0656;Le Thanh Son;46;Nu;79;D5;D;13/02/2025;Ðang làm vi?c;;11;750.000
+NS0657;Le Van Thi Huy;36;Nu;79;D5;D;21/09/2024;Ðang làm vi?c;;16;750.000
+NS0658;Hoang Minh My;37;Nu;79;D5;D;24/04/2025;Ðang làm vi?c;;9;750.000
+NS0659;Hoang Thi Linh;39;Nam;79;D5;D;07/08/2024;Ðang làm vi?c;;17;750.000
+NS0660;Hoang Duc Oanh;38;Nam;80;D6;D;21/01/2025;Ðang làm vi?c;;12;750.000
+NS0661;Tran Duc Yen;53;Nu;80;D6;D;10/08/2024;Ðang làm vi?c;;17;750.000
+NS0662;Dang Minh Oanh;42;Nam;80;D6;D;04/08/2025;Ðang làm vi?c;;5;750.000
+NS0663;Huynh Ngoc Khanh;50;Nu;80;D6;D;25/11/2024;Ðang làm vi?c;;14;750.000
+NS0664;Huynh Van Long;37;Nu;80;D6;D;03/12/2024;Ðã ngh? vi?c;28/09/2025;10;750.000
+NS0665;Huynh Thi Thao;50;Nu;80;D6;D;03/01/2025;Ðang làm vi?c;;12;750.000
+NS0666;Dang Ngoc Son;46;Nam;80;D6;D;17/01/2024;Ðang làm vi?c;;24;750.000
+NS0667;Do Duc Yen;43;Nam;80;D6;D;30/07/2024;Ðã ngh? vi?c;01/07/2025;13;750.000
+NS0668;Bui Anh Thien;54;Nam;81;D7;D;04/03/2024;Ðã ngh? vi?c;14/11/2025;21;750.000
+NS0669;Bui Quoc Hoa;44;Nam;81;D7;D;05/05/2024;Ðang làm vi?c;;20;750.000
+NS0670;Dang Gia Yen;37;Nam;81;D7;D;26/01/2024;Ðang làm vi?c;;24;750.000
+NS0671;Pham Quoc Tuan;53;Nam;81;D7;D;16/01/2024;Ðã ngh? vi?c;05/06/2025;18;750.000
+NS0672;Do Van Thi An;42;Nu;81;D7;D;14/06/2025;Ðang làm vi?c;;7;750.000
+NS0673;Nguyen Thi Giang;52;Nam;81;D7;D;03/09/2025;Ðang làm vi?c;;4;750.000
+NS0674;Hoang Thi Kim Huy;54;Nu;81;D7;D;08/09/2024;Ðang làm vi?c;;16;750.000
+NS0675;Bui Duc Huy;55;Nam;81;D7;D;12/11/2024;Ðang làm vi?c;;14;750.000
+NS0676;Do Gia Khanh;40;Nam;81;D7;D;08/05/2024;Ðang làm vi?c;;20;750.000
+NS0677;Pham Duc Ngan;41;Nam;82;D8;D;13/02/2025;Ðang làm vi?c;;11;750.000
+NS0678;Bui Quoc Nga;53;Nam;82;D8;D;30/11/2024;Ðã ngh? vi?c;27/07/2025;9;750.000
+NS0679;Pham Duc Cuong;47;Nu;82;D8;D;23/02/2025;Ðang làm vi?c;;11;750.000
+NS0680;Le Hong Ngan;41;Nam;82;D8;D;10/09/2025;Ðã ngh? vi?c;05/10/2025;2;750.000
+NS0681;Huynh Hong Giang;35;Nam;82;D8;D;07/03/2025;Ðã ngh? vi?c;15/06/2025;4;750.000
+NS0682;Dang Hong My;52;Nu;82;D8;D;24/05/2024;Ðang làm vi?c;;20;750.000
+NS0683;Dang Van Thi Huy;51;Nam;82;D8;D;09/01/2025;Ðã ngh? vi?c;23/03/2025;3;750.000
+NS0684;Nguyen Van Thi Quang;40;Nu;82;D8;D;12/06/2024;Ðang làm vi?c;;19;750.000
+NS0685;Nguyen Gia Kiet;38;Nam;83;D9;D;18/01/2024;Ðang làm vi?c;;24;750.000
+NS0686;Nguyen Thanh Son;54;Nam;83;D9;D;06/05/2024;Ðã ngh? vi?c;03/10/2025;18;750.000
+NS0687;Tran Minh Phat;40;Nam;83;D9;D;17/09/2025;Ðã ngh? vi?c;04/12/2025;4;750.000
+NS0688;Dang Thi Y;52;Nam;83;D9;D;02/06/2025;Ðang làm vi?c;;7;750.000
+NS0689;Nguyen Van Tuan;55;Nam;83;D9;D;10/04/2024;Ðã ngh? vi?c;20/12/2025;21;750.000
+NS0690;Hoang Van Thi Nhi;41;Nam;83;D9;D;10/12/2024;Ðã ngh? vi?c;20/10/2025;11;750.000
+NS0691;Bui Ngoc Kiet;41;Nu;83;D9;D;21/08/2024;Ðang làm vi?c;;17;750.000
+NS0692;Vo Ngoc Thien;50;Nu;83;D9;D;06/07/2024;Ðang làm vi?c;;18;750.000
+NS0693;Le Duc Linh;48;Nam;84;D10;D;28/07/2025;Ðang làm vi?c;;6;750.000
+NS0694;Hoang Thi Kim Phat;43;Nam;84;D10;D;02/03/2025;Ðang làm vi?c;;10;750.000
+NS0695;Vo Quoc Quang;42;Nam;84;D10;D;13/02/2024;Ðã ngh? vi?c;14/12/2025;23;750.000
+NS0696;Huynh Hong Nhi;42;Nam;84;D10;D;25/01/2025;Ðang làm vi?c;;12;750.000
+NS0697;Hoang Hong Vinh;44;Nam;84;D10;D;06/08/2025;Ðã ngh? vi?c;25/11/2025;4;750.000
+NS0698;Vo Thi Trang;39;Nam;84;D10;D;04/04/2025;Ðã ngh? vi?c;09/08/2025;5;750.000
+NS0699;Dang Gia Thao;42;Nam;84;D10;D;05/03/2025;Ðang làm vi?c;;10;750.000
+NS0700;Vo Thi Kim Manh;50;Nu;84;D10;D;05/04/2025;Ðang làm vi?c;;9;750.000
+NS0701;Bui Gia Manh;48;Nu;85;D11;D;19/05/2024;Ðang làm vi?c;;20;750.000
+NS0702;Nguyen Anh Phuong;35;Nu;85;D11;D;09/12/2024;Ðang làm vi?c;;13;750.000
+NS0703;Bui Hong Vy;35;Nam;85;D11;D;24/05/2025;Ðang làm vi?c;;8;750.000
+NS0704;Huynh Van Thi Long;49;Nam;85;D11;D;22/07/2025;Ðã ngh? vi?c;14/11/2025;5;750.000
+NS0705;Hoang Thi Bao;36;Nu;85;D11;D;02/11/2024;Ðang làm vi?c;;14;750.000
+NS0706;Pham Van An;43;Nam;85;D11;D;24/03/2025;Ðang làm vi?c;;10;750.000
+NS0707;Pham Minh Kiet;45;Nam;85;D11;D;24/06/2024;Ðã ngh? vi?c;15/06/2025;13;750.000
+NS0708;Pham Anh Tam;50;Nam;85;D11;D;16/06/2024;Ðang làm vi?c;;19;750.000
+NS0709;Nguyen Thi Vinh;52;Nam;86;D12;D;03/10/2025;Ðang làm vi?c;;3;750.000
+NS0710;Bui Minh Nga;50;Nam;86;D12;D;07/08/2024;Ðã ngh? vi?c;09/05/2025;10;750.000
+NS0711;Pham Anh Yen;47;Nu;86;D12;D;26/01/2025;Ðang làm vi?c;;12;750.000
+NS0712;Tran Duc Hanh;51;Nu;86;D12;D;19/01/2024;Ðang làm vi?c;;24;750.000
+NS0713;Nguyen Anh Huy;36;Nam;86;D12;D;24/01/2025;Ðang làm vi?c;;12;750.000
+NS0714;Tran Quoc An;53;Nam;86;D12;D;19/08/2024;Ðang làm vi?c;;17;750.000
+NS0715;Bui Anh Manh;43;Nam;86;D12;D;05/02/2024;Ðang làm vi?c;;23;750.000
+NS0716;Vo Gia Dat;54;Nu;86;D12;D;10/03/2025;Ðã ngh? vi?c;12/09/2025;7;750.000
+NS0717;Dang Quoc Tam;48;Nam;87;D13;D;14/10/2025;Ðã ngh? vi?c;23/10/2025;1;750.000
+NS0718;Dang Anh Khanh;40;Nam;87;D13;D;09/03/2024;Ðang làm vi?c;;22;750.000
+NS0719;Do Thanh Y;50;Nu;87;D13;D;28/02/2024;Ðang làm vi?c;;23;750.000
+NS0720;Vo Duc Kiet;45;Nam;87;D13;D;10/04/2025;Ðang làm vi?c;;9;750.000
+NS0721;Dang Thi Vy;36;Nam;87;D13;D;25/05/2025;Ðang làm vi?c;;8;750.000
+NS0722;Nguyen Thanh Ngan;44;Nam;87;D13;D;09/02/2025;Ðang làm vi?c;;11;750.000
+NS0723;Pham Quoc Cuong;46;Nam;87;D13;D;27/12/2024;Ðang làm vi?c;;13;750.000
+NS0724;Dang Thi Nam;48;Nam;87;D13;D;08/09/2024;Ðang làm vi?c;;16;750.000
+NS0725;Dang Gia Xuan;53;Nam;87;D13;D;17/06/2024;Ðang làm vi?c;;19;750.000
+NS0726;Bui Ngoc An;37;Nam;88;D14;D;26/12/2024;Ðang làm vi?c;;13;750.000
+NS0727;Nguyen Thi Kim Manh;45;Nam;88;D14;D;03/03/2025;Ðang làm vi?c;;10;750.000
+NS0728;Le Anh Linh;35;Nu;88;D14;D;25/03/2025;Ðang làm vi?c;;10;750.000
+NS0729;Tran Gia Vy;47;Nam;88;D14;D;22/08/2024;Ðã ngh? vi?c;16/05/2025;10;750.000
+NS0730;Dang Minh Phat;45;Nu;88;D14;D;10/05/2025;Ðã ngh? vi?c;23/12/2025;8;750.000
+NS0731;Bui Ngoc Nam;45;Nam;88;D14;D;17/12/2024;Ðang làm vi?c;;13;750.000
+NS0732;Pham Ngoc Linh;35;Nam;88;D14;D;24/08/2025;Ðang làm vi?c;;5;750.000
+NS0733;Pham Thi Chi;42;Nu;88;D14;D;01/07/2024;Ðang làm vi?c;;18;750.000
+NS0734;Dang Hong Thao;46;Nu;89;D15;D;30/08/2024;Ðang làm vi?c;;17;750.000
+NS0735;Huynh Minh Son;54;Nam;89;D15;D;31/01/2024;Ðang làm vi?c;;24;750.000
+NS0736;Huynh Van Thi Manh;52;Nam;89;D15;D;16/07/2025;Ðang làm vi?c;;6;750.000
+NS0737;Hoang Anh Bao;55;Nam;89;D15;D;11/07/2025;Ðã ngh? vi?c;23/07/2025;1;750.000
+NS0738;Huynh Thanh Thien;53;Nu;89;D15;D;11/10/2025;Ðang làm vi?c;;3;750.000
+NS0739;Hoang Ngoc Thuy;41;Nu;89;D15;D;27/06/2025;Ðang làm vi?c;;7;750.000
+NS0740;Pham Thanh Nga;43;Nam;89;D15;D;28/03/2024;Ðang làm vi?c;;22;750.000
+NS0741;Dang Anh Manh;37;Nu;89;D15;D;12/07/2025;Ðang làm vi?c;;6;750.000
+NS0742;Bui Thi Kim Son;36;Nu;90;D16;D;27/01/2024;Ðã ngh? vi?c;11/08/2025;20;750.000
+NS0743;Huynh Hong Quang;42;Nu;90;D16;D;20/01/2024;Ðang làm vi?c;;24;750.000
+NS0744;Dang Van Thi Quang;41;Nam;90;D16;D;21/12/2024;Ðã ngh? vi?c;05/08/2025;9;750.000
+NS0745;Vo Quoc Huy;37;Nam;90;D16;D;21/05/2024;Ðã ngh? vi?c;03/10/2025;18;750.000
+NS0746;Bui Ngoc Manh;37;Nam;90;D16;D;04/10/2025;Ðã ngh? vi?c;28/11/2025;2;750.000
+NS0747;Pham Van Thi Chi;52;Nu;90;D16;D;08/08/2024;Ðã ngh? vi?c;23/10/2025;15;750.000
+NS0748;Pham Ngoc Mai;40;Nu;90;D16;D;03/07/2024;Ðang làm vi?c;;18;750.000
+NS0749;Nguyen Thi Hieu;41;Nam;90;D16;D;25/10/2025;Ðang làm vi?c;;3;750.000
+NS0750;Dang Gia Huy;43;Nam;91;D17;D;14/04/2025;Ðang làm vi?c;;9;750.000
+NS0751;Huynh Thi Kim Bao;45;Nam;91;D17;D;13/10/2024;Ðang làm vi?c;;15;750.000
+NS0752;Pham Gia Nga;48;Nu;91;D17;D;14/01/2024;Ðang làm vi?c;;24;750.000
+NS0753;Vo Van Tuan;38;Nu;91;D17;D;07/09/2025;Ðang làm vi?c;;4;750.000
+NS0754;Nguyen Van Thi Thao;35;Nu;91;D17;D;13/05/2024;Ðang làm vi?c;;20;750.000
+NS0755;Bui Duc Kiet;49;Nam;91;D17;D;29/05/2025;Ðã ngh? vi?c;24/07/2025;3;750.000
+NS0756;Do Ngoc Cuong;36;Nu;91;D17;D;03/06/2024;Ðang làm vi?c;;19;750.000
+NS0757;Pham Van Thi My;43;Nam;91;D17;D;15/06/2025;Ðã ngh? vi?c;07/12/2025;7;750.000
+NS0758;Do Anh Hoa;52;Nu;92;D18;D;09/08/2025;Ðang làm vi?c;;5;750.000
+NS0759;Hoang Hong Cuong;51;Nam;92;D18;D;12/05/2024;Ðang làm vi?c;;20;750.000
+NS0760;Nguyen Ngoc Manh;45;Nam;92;D18;D;10/03/2024;Ðang làm vi?c;;22;750.000
+NS0761;Vo Quoc Vinh;55;Nam;92;D18;D;19/06/2025;Ðang làm vi?c;;7;750.000
+NS0762;Nguyen Ngoc Nhi;36;Nu;92;D18;D;19/03/2024;Ðang làm vi?c;;22;750.000
+NS0763;Tran Thi Kim Khanh;48;Nu;92;D18;D;09/03/2024;Ðang làm vi?c;;22;750.000
+NS0764;Vo Van Giang;44;Nam;92;D18;D;08/02/2025;Ðang làm vi?c;;11;750.000
+NS0765;Bui Thi Hoa;37;Nam;92;D18;D;05/08/2024;Ðang làm vi?c;;17;750.000
+NS0766;Pham Minh Xuan;42;Nam;93;D19;D;28/08/2025;Ðang làm vi?c;;5;750.000
+NS0767;Huynh Van Thi Quang;39;Nu;93;D19;D;10/07/2025;Ðang làm vi?c;;6;750.000
+NS0768;Hoang Hong Thao;38;Nam;93;D19;D;17/11/2024;Ðã ngh? vi?c;18/10/2025;12;750.000
+NS0769;Bui Minh Ngan;45;Nam;93;D19;D;02/07/2025;Ðang làm vi?c;;6;750.000
+NS0770;Nguyen Thi Kim Chi;38;Nam;93;D19;D;03/10/2024;Ðang làm vi?c;;15;750.000
+NS0771;Tran Ngoc Nam;51;Nam;93;D19;D;18/09/2024;Ðang làm vi?c;;16;750.000
+NS0772;Pham Thanh Manh;42;Nam;93;D19;D;12/05/2025;Ðang làm vi?c;;8;750.000
+NS0773;Vo Van Thi Kiet;43;Nam;93;D19;D;09/01/2024;Ðang làm vi?c;;24;750.000
+NS0774;Dang Ngoc An;36;Nam;94;D20;D;29/01/2025;Ðang làm vi?c;;12;750.000
+NS0775;Tran Ngoc Giang;52;Nu;94;D20;D;27/01/2024;Ðang làm vi?c;;24;750.000
+NS0776;Do Anh Ngan;52;Nu;94;D20;D;16/07/2024;Ðã ngh? vi?c;16/10/2025;16;750.000
+NS0777;Huynh Ngoc Phat;40;Nam;94;D20;D;01/05/2024;Ðang làm vi?c;;20;750.000
+NS0778;Bui Anh Tam;37;Nam;94;D20;D;07/01/2025;Ðang làm vi?c;;12;750.000
+NS0779;Bui Gia Thien;54;Nam;94;D20;D;14/01/2025;Ðang làm vi?c;;12;750.000
+NS0780;Nguyen Anh Oanh;50;Nam;94;D20;D;04/12/2024;Ðang làm vi?c;;13;750.000
+NS0781;Hoang Thi Ngan;35;Nam;94;D20;D;13/07/2025;Ðang làm vi?c;;6;750.000
+NS0782;Do Van Khanh;44;Nam;94;D20;D;03/01/2024;Ðang làm vi?c;;24;750.000
+NS0783;Nguyen Hong Hanh;51;Nu;95;D21;D;19/07/2024;Ðang làm vi?c;;18;750.000
+NS0784;Tran Minh Trang;49;Nam;95;D21;D;14/02/2025;Ðang làm vi?c;;11;750.000
+NS0785;Le Duc Tam;41;Nam;95;D21;D;19/07/2025;Ðang làm vi?c;;6;750.000
+NS0786;Vo Van Hoa;39;Nu;95;D21;D;08/04/2025;Ðang làm vi?c;;9;750.000
+NS0787;Vo Thanh Tuan;40;Nam;95;D21;D;24/06/2024;Ðang làm vi?c;;19;750.000
+NS0788;Pham Thanh Yen;37;Nam;95;D21;D;06/04/2025;Ðang làm vi?c;;9;750.000
+NS0789;Dang Van Dat;48;Nu;95;D21;D;21/09/2024;Ðang làm vi?c;;16;750.000
+NS0790;Le Thanh Mai;42;Nu;95;D21;D;19/07/2024;Ðang làm vi?c;;18;750.000
+NS0791;Le Minh Vinh;43;Nu;96;D22;D;04/01/2024;Ðã ngh? vi?c;28/08/2025;20;750.000
+NS0792;Bui Thi Nga;54;Nam;96;D22;D;02/04/2024;Ðang làm vi?c;;21;750.000
+NS0793;Hoang Duc Huy;50;Nam;96;D22;D;09/09/2024;Ðang làm vi?c;;16;750.000
+NS0794;Do Minh Thao;37;Nam;96;D22;D;13/08/2024;Ðang làm vi?c;;17;750.000
+NS0795;Hoang Anh Nhi;53;Nam;96;D22;D;12/02/2025;Ðang làm vi?c;;11;750.000
+NS0796;Dang Quoc Son;48;Nam;96;D22;D;12/08/2025;Ðã ngh? vi?c;15/10/2025;3;750.000
+NS0797;Nguyen Quoc Thao;46;Nam;96;D22;D;21/10/2025;Ðã ngh? vi?c;23/12/2025;3;750.000
+NS0798;Tran Anh Quang;42;Nam;96;D22;D;18/12/2024;Ðang làm vi?c;;13;750.000
+NS0799;Tran Quoc Khanh;45;Nu;97;D23;D;24/07/2025;Ðang làm vi?c;;6;750.000
+NS0800;Huynh Van Thi Tuan;41;Nam;97;D23;D;18/06/2024;Ðang làm vi?c;;19;750.000
+NS0801;Dang Van Thi Dat;35;Nam;97;D23;D;26/01/2025;Ðã ngh? vi?c;07/04/2025;4;750.000
+NS0802;Bui Quoc Oanh;52;Nam;97;D23;D;08/01/2024;Ðang làm vi?c;;24;750.000
+NS0803;Dang Ngoc Hoa;41;Nam;97;D23;D;31/10/2025;Ðang làm vi?c;;3;750.000
+NS0804;Nguyen Duc Phat;45;Nam;97;D23;D;13/07/2024;Ðang làm vi?c;;18;750.000
+NS0805;Hoang Quoc Linh;36;Nam;97;D23;D;27/12/2024;Ðã ngh? vi?c;25/05/2025;6;750.000
+NS0806;Nguyen Duc Giang;46;Nam;97;D23;D;20/01/2025;Ðang làm vi?c;;12;750.000
+NS0807;Tran Anh Linh;47;Nu;98;E1;E;24/06/2025;Ðang làm vi?c;;7;750.000
+NS0808;Tran Minh Oanh;49;Nu;98;E1;E;02/01/2025;Ðang làm vi?c;;12;750.000
+NS0809;Bui Gia Phuong;38;Nu;98;E1;E;01/08/2025;Ðang làm vi?c;;5;750.000
+NS0810;Le Ngoc Mai;41;Nam;98;E1;E;18/09/2024;Ðang làm vi?c;;16;750.000
+NS0811;Hoang Thanh Nam;42;Nam;98;E1;E;04/12/2024;Ðang làm vi?c;;13;750.000
+NS0812;Bui Minh Khanh;46;Nam;98;E1;E;07/10/2024;Ðã ngh? vi?c;29/05/2025;8;750.000
+NS0813;Vo Hong An;47;Nu;98;E1;E;13/03/2025;Ðang làm vi?c;;10;750.000
+NS0814;Dang Gia Bao;54;Nam;98;E1;E;05/06/2025;Ðang làm vi?c;;7;750.000
+NS0815;Le Minh An;42;Nu;98;E1;E;02/05/2025;Ðang làm vi?c;;8;750.000
+NS0816;Bui Gia Dung;41;Nu;99;E2;E;13/06/2025;Ðang làm vi?c;;7;750.000
+NS0817;Pham Van Cuong;50;Nu;99;E2;E;30/12/2024;Ðã ngh? vi?c;05/03/2025;4;750.000
+NS0818;Do Hong Giang;38;Nu;99;E2;E;13/05/2025;Ðang làm vi?c;;8;750.000
+NS0819;Dang Van Thi Long;37;Nam;99;E2;E;08/06/2025;Ðang làm vi?c;;7;750.000
+NS0820;Dang Thanh Yen;35;Nam;99;E2;E;13/02/2025;Ðang làm vi?c;;11;750.000
+NS0821;Hoang Ngoc Kiet;37;Nam;99;E2;E;03/01/2025;Ðã ngh? vi?c;19/04/2025;4;750.000
+NS0822;Nguyen Hong Giang;47;Nam;99;E2;E;27/02/2024;Ðang làm vi?c;;23;750.000
+NS0823;Dang Ngoc Trang;38;Nam;99;E2;E;25/02/2025;Ðã ngh? vi?c;07/07/2025;6;750.000
+NS0824;Dang Thi Tam;52;Nam;100;E3;E;21/11/2024;Ðang làm vi?c;;14;750.000
+NS0825;Pham Van Son;50;Nam;100;E3;E;25/01/2024;Ðang làm vi?c;;24;750.000
+NS0826;Bui Van Thi Manh;35;Nu;100;E3;E;28/05/2025;Ðang làm vi?c;;8;750.000
+NS0827;Dang Anh Nam;53;Nam;100;E3;E;28/01/2024;Ðang làm vi?c;;24;750.000
+NS0828;Hoang Duc Tam;52;Nu;100;E3;E;20/04/2025;Ðang làm vi?c;;9;750.000
+NS0829;Le Ngoc Cuong;49;Nam;100;E3;E;13/02/2025;Ðã ngh? vi?c;19/09/2025;8;750.000
+NS0830;Do Van Nga;51;Nu;100;E3;E;24/06/2025;Ðang làm vi?c;;7;750.000
+NS0831;Tran Anh Nga;42;Nam;100;E3;E;16/09/2025;Ðang làm vi?c;;4;750.000
+NS0832;Nguyen Hong Bao;46;Nam;101;E4;E;28/02/2025;Ðang làm vi?c;;11;750.000
+NS0833;Do Gia Vy;50;Nam;101;E4;E;23/10/2025;Ðang làm vi?c;;3;750.000
+NS0834;Bui Thanh Nam;41;Nam;101;E4;E;22/01/2025;Ðang làm vi?c;;12;750.000
+NS0835;Pham Minh Binh;37;Nam;101;E4;E;15/07/2025;Ðang làm vi?c;;6;750.000
+NS0836;Bui Gia Binh;51;Nam;101;E4;E;08/10/2024;Ðang làm vi?c;;15;750.000
+NS0837;Vo Van Thi Dat;40;Nam;101;E4;E;13/06/2025;Ðang làm vi?c;;7;750.000
+NS0838;Dang Thi Kim Linh;37;Nu;101;E4;E;18/12/2024;Ðang làm vi?c;;13;750.000
+NS0839;Pham Anh Xuan;52;Nu;101;E4;E;03/01/2024;Ðang làm vi?c;;24;750.000
+NS0840;Le Van Binh;46;Nu;101;E4;E;19/08/2024;Ðang làm vi?c;;17;750.000
+NS0841;Vo Van Thi Lam;49;Nam;102;E5;E;19/03/2024;Ðang làm vi?c;;22;750.000
+NS0842;Le Duc Ngan;55;Nam;102;E5;E;19/03/2025;Ðã ngh? vi?c;24/09/2025;7;750.000
+NS0843;Dang Gia Nhi;44;Nam;102;E5;E;22/10/2024;Ðang làm vi?c;;15;750.000
+NS0844;Bui Thi Kim Hieu;55;Nam;102;E5;E;09/09/2024;Ðang làm vi?c;;16;750.000
+NS0845;Hoang Thi Hoa;46;Nu;102;E5;E;21/09/2025;Ðã ngh? vi?c;18/11/2025;3;750.000
+NS0846;Do Gia Lam;47;Nam;102;E5;E;14/04/2024;Ðã ngh? vi?c;16/12/2025;21;750.000
+NS0847;Bui Van Thi Thuy;45;Nam;102;E5;E;17/07/2025;Ðang làm vi?c;;6;750.000
+NS0848;Huynh Minh Binh;35;Nu;102;E5;E;03/08/2024;Ðang làm vi?c;;17;750.000
+NS0849;Dang Quoc Giang;52;Nam;102;E5;E;13/09/2025;Ðang làm vi?c;;4;750.000
+NS0850;Vo Thanh Dung;36;Nam;103;E6;E;08/11/2024;Ðã ngh? vi?c;30/12/2025;14;750.000
+NS0851;Bui Thanh Bao;48;Nam;103;E6;E;27/01/2024;Ðang làm vi?c;;24;750.000
+NS0852;Nguyen Quoc Hoa;41;Nu;103;E6;E;01/07/2025;Ðang làm vi?c;;6;750.000
+NS0853;Hoang Quoc Quang;36;Nu;103;E6;E;11/02/2025;Ðang làm vi?c;;11;750.000
+NS0854;Do Thi Vy;49;Nu;103;E6;E;24/01/2025;Ðang làm vi?c;;12;750.000
+NS0855;Pham Gia Thao;46;Nam;103;E6;E;09/06/2024;Ðang làm vi?c;;19;750.000
+NS0856;Do Van Hieu;54;Nu;103;E6;E;29/10/2025;Ðã ngh? vi?c;17/11/2025;2;750.000
+NS0857;Do Van Trang;40;Nu;103;E6;E;12/01/2025;Ðang làm vi?c;;12;750.000
+NS0858;Vo Quoc Tam;40;Nam;103;E6;E;24/02/2024;Ðang làm vi?c;;23;750.000
+NS0859;Vo Thi Chi;43;Nam;104;E7;E;03/01/2025;Ðang làm vi?c;;12;750.000
+NS0860;Dang Van Long;52;Nam;104;E7;E;09/03/2024;Ðang làm vi?c;;22;750.000
+NS0861;Hoang Minh Vinh;41;Nam;104;E7;E;25/05/2025;Ðã ngh? vi?c;19/10/2025;6;750.000
+NS0862;Tran Van Thi Chi;41;Nam;104;E7;E;14/11/2024;Ðã ngh? vi?c;28/07/2025;9;750.000
+NS0863;Tran Thi Kim Kiet;51;Nu;104;E7;E;31/03/2025;Ðã ngh? vi?c;16/07/2025;5;750.000
+NS0864;Huynh Thi Kim Nhi;51;Nu;104;E7;E;30/10/2024;Ðang làm vi?c;;15;750.000
+NS0865;Pham Thanh Kiet;54;Nam;104;E7;E;15/10/2025;Ðang làm vi?c;;3;750.000
+NS0866;Hoang Quoc Binh;46;Nam;104;E7;E;30/07/2024;Ðã ngh? vi?c;04/11/2025;17;750.000
+NS0867;Hoang Quoc Oanh;36;Nu;105;E8;E;04/03/2025;Ðang làm vi?c;;10;750.000
+NS0868;Dang Van Thi Thao;48;Nu;105;E8;E;07/12/2024;Ðã ngh? vi?c;01/11/2025;12;750.000
+NS0869;Huynh Thanh Dung;42;Nam;105;E8;E;28/03/2024;Ðã ngh? vi?c;14/07/2025;17;750.000
+NS0870;Hoang Gia Ngan;53;Nam;105;E8;E;17/11/2024;Ðang làm vi?c;;14;750.000
+NS0871;Le Van Thi Quang;51;Nam;105;E8;E;26/10/2025;Ðang làm vi?c;;3;750.000
+NS0872;Nguyen Van Thi An;43;Nam;105;E8;E;14/10/2024;Ðã ngh? vi?c;08/08/2025;11;750.000
+NS0873;Bui Minh Thien;47;Nu;105;E8;E;27/07/2024;Ðang làm vi?c;;18;750.000
+NS0874;Pham Van Giang;46;Nu;105;E8;E;20/10/2025;Ðang làm vi?c;;3;750.000
+NS0875;Pham Minh Y;46;Nam;105;E8;E;06/07/2025;Ðang làm vi?c;;6;750.000
+NS0876;Do Van Thi Thuy;44;Nu;106;E9;E;30/01/2024;Ðang làm vi?c;;24;750.000
+NS0877;Le Thi Kim Chi;51;Nam;106;E9;E;28/10/2024;Ðã ngh? vi?c;16/07/2025;10;750.000
+NS0878;Dang Thanh Nam;43;Nu;106;E9;E;11/01/2025;Ðang làm vi?c;;12;750.000
+NS0879;Huynh Van Thi Mai;49;Nu;106;E9;E;28/07/2024;Ðang làm vi?c;;18;750.000
+NS0880;Do Quoc Hanh;37;Nu;106;E9;E;06/01/2024;Ðang làm vi?c;;24;750.000
+NS0881;Do Ngoc Vinh;38;Nu;106;E9;E;23/04/2024;Ðang làm vi?c;;21;750.000
+NS0882;Hoang Van An;43;Nam;106;E9;E;28/02/2025;Ðang làm vi?c;;11;750.000
+NS0883;Vo Van Thi Mai;52;Nam;106;E9;E;25/10/2025;Ðã ngh? vi?c;22/11/2025;2;750.000
+NS0884;Dang Duc Thao;44;Nam;106;E9;E;05/06/2025;Ðã ngh? vi?c;15/12/2025;7;750.000
+NS0885;Pham Gia Mai;37;Nu;107;E10;E;19/06/2025;Ðang làm vi?c;;7;750.000
+NS0886;Dang Minh Hoa;46;Nam;107;E10;E;21/04/2025;Ðã ngh? vi?c;04/11/2025;8;750.000
+NS0887;Dang Thi Kim Ngan;46;Nu;107;E10;E;27/12/2024;Ðang làm vi?c;;13;750.000
+NS0888;Nguyen Van Thi Dat;53;Nam;107;E10;E;07/08/2025;Ðang làm vi?c;;5;750.000
+NS0889;Le Thi Kim Hoa;53;Nam;107;E10;E;22/01/2025;Ðang làm vi?c;;12;750.000
+NS0890;Tran Minh Khanh;38;Nam;107;E10;E;26/10/2025;Ðang làm vi?c;;3;750.000
+NS0891;Bui Gia Tam;43;Nam;107;E10;E;10/07/2025;Ðang làm vi?c;;6;750.000
+NS0892;Le Minh Quang;39;Nam;107;E10;E;08/09/2025;Ðang làm vi?c;;4;750.000
+NS0893;Hoang Van Thi Linh;39;Nam;108;E11;E;10/04/2025;Ðang làm vi?c;;9;750.000
+NS0894;Nguyen Gia Thuy;49;Nam;108;E11;E;29/04/2025;Ðang làm vi?c;;9;750.000
+NS0895;Huynh Quoc Linh;55;Nam;108;E11;E;07/11/2024;Ðang làm vi?c;;14;750.000
+NS0896;Hoang Thanh Phat;47;Nam;108;E11;E;03/11/2024;Ðã ngh? vi?c;11/10/2025;12;750.000
+NS0897;Nguyen Thi Kim Hoa;46;Nam;108;E11;E;02/03/2024;Ðang làm vi?c;;22;750.000
+NS0898;Do Minh Yen;46;Nu;108;E11;E;14/05/2025;Ðang làm vi?c;;8;750.000
+NS0899;Pham Thi Khanh;46;Nam;108;E11;E;25/08/2025;Ðã ngh? vi?c;26/09/2025;2;750.000
+NS0900;Hoang Van Thi Chi;54;Nam;108;E11;E;23/12/2024;Ðã ngh? vi?c;02/05/2025;6;750.000
+NS0901;Dang Van Thi Bao;39;Nu;108;E11;E;05/12/2024;Ðang làm vi?c;;13;750.000
+NS0902;Dang Hong Kiet;40;Nam;109;E12;E;25/07/2025;Ðang làm vi?c;;6;750.000
+NS0903;Le Van Thi An;55;Nam;109;E12;E;10/11/2024;Ðang làm vi?c;;14;750.000
+NS0904;Bui Anh Oanh;45;Nam;109;E12;E;10/05/2025;Ðang làm vi?c;;8;750.000
+NS0905;Nguyen Anh Vy;37;Nam;109;E12;E;22/06/2025;Ðã ngh? vi?c;07/11/2025;6;750.000
+NS0906;Huynh Anh Nam;35;Nam;109;E12;E;05/01/2024;Ðang làm vi?c;;24;750.000
+NS0907;Bui Ngoc Oanh;52;Nam;109;E12;E;11/04/2025;Ðang làm vi?c;;9;750.000
+NS0908;Pham Van Thien;40;Nu;109;E12;E;15/07/2025;Ðang làm vi?c;;6;750.000
+NS0909;Hoang Gia Nga;47;Nam;109;E12;E;16/02/2025;Ðang làm vi?c;;11;750.000
+NS0910;Dang Duc Cuong;35;Nam;110;E13;E;06/10/2025;Ðang làm vi?c;;3;750.000
+NS0911;Pham Hong Y;54;Nam;110;E13;E;28/02/2025;Ðang làm vi?c;;11;750.000
+NS0912;Huynh Minh Oanh;53;Nu;110;E13;E;14/04/2024;Ðang làm vi?c;;21;750.000
+NS0913;Nguyen Duc An;43;Nam;110;E13;E;05/02/2025;Ðang làm vi?c;;11;750.000
+NS0914;Pham Van Thi Tuan;50;Nam;110;E13;E;27/03/2024;Ðã ngh? vi?c;16/04/2025;14;750.000
+NS0915;Nguyen Van Giang;54;Nu;110;E13;E;17/01/2024;Ðã ngh? vi?c;05/08/2025;20;750.000
+NS0916;Nguyen Thi Chi;35;Nam;110;E13;E;03/06/2024;Ðang làm vi?c;;19;750.000
+NS0917;Nguyen Anh Y;40;Nam;110;E13;E;05/06/2025;Ðang làm vi?c;;7;750.000
+NS0918;Le Hong Nga;41;Nam;110;E13;E;26/06/2025;Ðang làm vi?c;;7;750.000
+NS0919;Tran Minh Quang;53;Nam;111;E14;E;07/08/2024;Ðã ngh? vi?c;20/08/2025;13;750.000
+NS0920;Hoang Minh Giang;45;Nu;111;E14;E;22/08/2024;Ðang làm vi?c;;17;750.000
+NS0921;Huynh Hong Bao;46;Nam;111;E14;E;02/11/2024;Ðang làm vi?c;;14;750.000
+NS0922;Do Thi Quang;49;Nam;111;E14;E;07/10/2025;Ðang làm vi?c;;3;750.000
+NS0923;Le Thi Kim Thao;54;Nam;111;E14;E;30/03/2024;Ðang làm vi?c;;22;750.000
+NS0924;Dang Duc Quang;55;Nam;111;E14;E;26/05/2025;Ðang làm vi?c;;8;750.000
+NS0925;Vo Thanh Hieu;48;Nu;111;E14;E;18/02/2024;Ðang làm vi?c;;23;750.000
+NS0926;Bui Anh Nam;35;Nam;111;E14;E;16/02/2025;Ðang làm vi?c;;11;750.000
+NS0927;Bui Duc Phuong;37;Nam;111;E14;E;05/07/2025;Ðang làm vi?c;;6;750.000
+NS0928;Hoang Minh Tuan;43;Nam;111;E14;E;26/02/2024;Ðang làm vi?c;;23;750.000
+NS0929;Do Ngoc Oanh;40;Nam;112;E15;E;24/06/2024;Ðang làm vi?c;;19;750.000
+NS0930;Tran Duc Bao;47;Nam;112;E15;E;27/03/2025;Ðang làm vi?c;;10;750.000
+NS0931;Do Quoc Long;35;Nam;112;E15;E;18/08/2025;Ðang làm vi?c;;5;750.000
+NS0932;Bui Gia Quang;47;Nam;112;E15;E;03/11/2024;Ðang làm vi?c;;14;750.000
+NS0933;Huynh Hong Hieu;38;Nu;112;E15;E;24/08/2024;Ðã ngh? vi?c;12/04/2025;9;750.000
+NS0934;Le Minh Ngan;42;Nam;112;E15;E;15/01/2024;Ðang làm vi?c;;24;750.000
+NS0935;Nguyen Van Thi Y;52;Nu;112;E15;E;31/05/2025;Ðã ngh? vi?c;31/08/2025;4;750.000
+NS0936;Do Hong Cuong;36;Nu;112;E15;E;20/11/2024;Ðang làm vi?c;;14;750.000
+NS0937;Pham Hong Tuan;51;Nam;112;E15;E;26/11/2024;Ðang làm vi?c;;14;750.000
+NS0938;Dang Van Oanh;50;Nam;113;E16;E;23/09/2024;Ðã ngh? vi?c;23/07/2025;11;750.000
+NS0939;Do Quoc Vinh;47;Nam;113;E16;E;17/01/2025;Ðang làm vi?c;;12;750.000
+NS0940;Tran Duc Nhi;45;Nam;113;E16;E;11/01/2025;Ðang làm vi?c;;12;750.000
+NS0941;Tran Thi Yen;53;Nam;113;E16;E;14/04/2025;Ðã ngh? vi?c;27/10/2025;7;750.000
+NS0942;Hoang Van My;42;Nu;113;E16;E;07/03/2025;Ðang làm vi?c;;10;750.000
+NS0943;Dang Thanh Chi;41;Nam;113;E16;E;03/03/2024;Ðang làm vi?c;;22;750.000
+NS0944;Hoang Ngoc Manh;55;Nu;113;E16;E;25/10/2024;Ðang làm vi?c;;15;750.000
+NS0945;Vo Anh Giang;36;Nu;113;E16;E;15/01/2025;Ðang làm vi?c;;12;750.000
+NS0946;Tran Gia Linh;35;Nam;114;E17;E;11/02/2025;Ðã ngh? vi?c;02/09/2025;8;750.000
+NS0947;Huynh Gia Thien;54;Nam;114;E17;E;28/04/2025;Ðang làm vi?c;;9;750.000
+NS0948;Do Minh Lam;46;Nam;114;E17;E;30/10/2025;Ðang làm vi?c;;3;750.000
+NS0949;Hoang Thi Kim Yen;45;Nam;114;E17;E;24/08/2025;Ðang làm vi?c;;5;750.000
+NS0950;Dang Van Thi Mai;49;Nam;114;E17;E;13/05/2024;Ðang làm vi?c;;20;750.000
+NS0951;Huynh Thi Kim Oanh;37;Nam;114;E17;E;10/01/2024;Ðang làm vi?c;;24;750.000
+NS0952;Tran Anh Oanh;42;Nam;114;E17;E;03/04/2024;Ðang làm vi?c;;21;750.000
+NS0953;Nguyen Quoc Binh;44;Nam;114;E17;E;21/04/2025;Ðang làm vi?c;;9;750.000
+NS0954;Dang Thi Trang;38;Nam;114;E17;E;10/05/2024;Ðã ngh? vi?c;05/08/2025;16;750.000
+NS0955;Hoang Quoc Phat;44;Nu;114;E17;E;06/03/2025;Ðang làm vi?c;;10;750.000
+NS0956;Vo Gia Chi;36;Nam;115;E18;E;15/10/2024;Ðang làm vi?c;;15;750.000
+NS0957;Vo Ngoc Y;36;Nam;115;E18;E;10/06/2024;Ðang làm vi?c;;19;750.000
+NS0958;Dang Minh Khanh;41;Nam;115;E18;E;28/10/2024;Ðã ngh? vi?c;07/12/2025;15;750.000
+NS0959;Pham Thanh Hoa;44;Nam;115;E18;E;29/03/2025;Ðang làm vi?c;;10;750.000
+NS0960;Nguyen Minh Tam;46;Nam;115;E18;E;11/08/2025;Ðang làm vi?c;;5;750.000
+NS0961;Nguyen Gia Phuong;36;Nu;115;E18;E;20/04/2025;Ðang làm vi?c;;9;750.000
+NS0962;Do Duc Binh;37;Nam;115;E18;E;04/07/2024;Ðã ngh? vi?c;27/07/2025;13;750.000
+NS0963;Tran Thi Nhi;47;Nam;115;E18;E;22/10/2025;Ðang làm vi?c;;3;750.000
+NS0964;Dang Van Thi Khanh;51;Nam;116;E19;E;11/03/2024;Ðã ngh? vi?c;17/09/2025;19;750.000
+NS0965;Vo Minh Thuy;55;Nam;116;E19;E;30/11/2024;Ðang làm vi?c;;14;750.000
+NS0966;Tran Minh Hanh;45;Nu;116;E19;E;26/02/2024;Ðang làm vi?c;;23;750.000
+NS0967;Bui Anh Hanh;41;Nam;116;E19;E;22/09/2024;Ðang làm vi?c;;16;750.000
+NS0968;Do Anh Cuong;35;Nam;116;E19;E;18/05/2024;Ðang làm vi?c;;20;750.000
+NS0969;Do Anh Thien;45;Nam;116;E19;E;24/07/2024;Ðang làm vi?c;;18;750.000
+NS0970;Vo Van Thi Chi;43;Nam;116;E19;E;16/06/2025;Ðang làm vi?c;;7;750.000
+NS0971;Nguyen Anh Ngan;47;Nam;116;E19;E;16/10/2024;Ðang làm vi?c;;15;750.000
+NS0972;Tran Van Thuy;48;Nam;116;E19;E;29/11/2024;Ðang làm vi?c;;14;750.000
+NS0973;Nguyen Quoc An;45;Nam;117;E20;E;11/08/2025;Ðã ngh? vi?c;14/08/2025;1;750.000
+NS0974;Le Gia My;45;Nu;117;E20;E;20/10/2025;Ðang làm vi?c;;3;750.000
+NS0975;Huynh Thi Mai;46;Nam;117;E20;E;26/07/2025;Ðã ngh? vi?c;21/09/2025;3;750.000
+NS0976;Vo Ngoc Nhi;37;Nam;117;E20;E;30/06/2024;Ðang làm vi?c;;19;750.000
+NS0977;Pham Ngoc Kiet;36;Nu;117;E20;E;21/09/2025;Ðang làm vi?c;;4;750.000
+NS0978;Dang Thanh Khanh;40;Nam;117;E20;E;02/11/2024;Ðang làm vi?c;;14;750.000
+NS0979;Tran Gia Thuy;46;Nu;117;E20;E;10/08/2024;Ðang làm vi?c;;17;750.000
+NS0980;Le Van Bao;52;Nu;117;E20;E;19/05/2024;Ðang làm vi?c;;20;750.000
+NS0981;Dang Thi Manh;44;Nu;118;E21;E;22/07/2025;Ðã ngh? vi?c;14/08/2025;2;750.000
+NS0982;Tran Minh Xuan;40;Nam;118;E21;E;26/08/2025;Ðang làm vi?c;;5;750.000
+NS0983;Do Thanh Dat;37;Nu;118;E21;E;11/06/2025;Ðang làm vi?c;;7;750.000
+NS0984;Pham Thanh Tam;41;Nam;118;E21;E;05/01/2024;Ðang làm vi?c;;24;750.000
+NS0985;Vo Duc Vinh;43;Nam;118;E21;E;02/08/2025;Ðang làm vi?c;;5;750.000
+NS0986;Vo Quoc Chi;36;Nu;118;E21;E;16/01/2024;Ðang làm vi?c;;24;750.000
+NS0987;Huynh Hong Hoa;55;Nam;118;E21;E;05/04/2025;Ðang làm vi?c;;9;750.000
+NS0988;Dang Van Thi Tuan;51;Nam;118;E21;E;22/01/2024;Ðã ngh? vi?c;28/08/2025;20;750.000
+NS0989;Vo Anh Vinh;41;Nam;118;E21;E;06/07/2025;Ðã ngh? vi?c;18/08/2025;2;750.000
+NS0990;Dang Ngoc Lam;36;Nam;118;E21;E;12/01/2025;Ðang làm vi?c;;12;750.000
+NS0991;Do Van Thi Hoa;43;Nu;119;E21;E;29/05/2025;Ðang làm vi?c;;8;750.000
+NS0992;Le Van Tam;50;Nam;119;E21;E;14/07/2025;Ðang làm vi?c;;6;750.000
+NS0993;Do Gia Tuan;47;Nam;119;E21;E;01/06/2025;Ðang làm vi?c;;7;750.000
+NS0994;Dang Thi Kim Thuy;48;Nam;119;E21;E;13/03/2025;Ðang làm vi?c;;10;750.000
+NS0995;Vo Duc Binh;46;Nu;119;E21;E;30/10/2024;Ðã ngh? vi?c;14/03/2025;6;750.000
+NS0996;Bui Ngoc Hieu;35;Nam;119;E21;E;05/07/2025;Ðã ngh? vi?c;16/12/2025;6;750.000
+NS0997;Dang Anh Dat;38;Nam;119;E21;E;30/08/2024;Ðang làm vi?c;;17;750.000
+NS0998;Huynh Gia Vinh;44;Nam;119;E21;E;20/06/2024;Ðang làm vi?c;;19;750.000
+NS0999;Dang Minh Son;55;Nu;119;E21;E;03/08/2025;Ðang làm vi?c;;5;750.000
+NS1000;Nguyen Thanh Manh;48;Nu;119;E21;E;04/08/2024;Ðang làm vi?c;;17;750.000
